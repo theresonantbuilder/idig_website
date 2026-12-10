@@ -78,7 +78,7 @@ But vectors don't understand meaning. They identify mathematical relationships. 
 
 iDIG starts with organized information and feeds that can be tuned around subjects and interests. Rather than treating information as a chronological stream of headlines, it becomes material for exploration.
 
-It is important to know that iDIG never scrapes an article for inference. It only takes the subject from the headline or the query, searches the web for context from this subject, then generates a breakdown with AI of the subject and related trails in the resulting page. If an article is used for the subject, a link to the source is displayed prominently in the page and sources found around the subject are used liberally in a DIG page. iDIG is for context to drive curiosity. It will never be a replacement for creativity found from the human spirit.
+It is important to know that a DIG never scrapes an article for inference. It takes the subject from the headline or the query, searches the web for context on that subject, then generates a breakdown with AI of the subject and related trails in the resulting page. A curator may add a further research pass that reads source pages in full, where the site allows it. If an article is used for the subject, a link to the source is displayed prominently in the page and sources found around the subject are used liberally in a DIG page. iDIG is for context to drive curiosity. It will never be a replacement for creativity found from the human spirit.
 
 As information enters the system, semantic relationships help surface connections to broader subjects and lines of inquiry through the Social, Semantic, Experiential, and Wonder dimensions. The same approach applies when someone searches for a word, phrase, or subject. Instead of simply returning results, iDIG creates an enriched experience with additional context and pathways for exploration.
 
@@ -213,6 +213,8 @@ There is a difficult question behind all of this: How do we make this sustainabl
 The existing web economy is largely built around attention. Platforms monetize engagement, personal data, and advertising, creating incentives to keep people consuming rather than discovering. A different kind of web requires a different economic foundation.
 
 iDIG explores an alternative through sponsorship, shared contribution, and economic participation. Rather than monetizing the attention of observers, the objective is to direct resources toward the people and infrastructure that make meaningful discovery possible.
+
+This is the model I am building toward, and not all of it is in place today. Observers can already bring their own Gemini key, and each invite still includes a few free DIGs that iDIG pays for. Sponsorship and revenue sharing are not built yet.
 
 Curators contribute their expertise, perspective, and intention, bringing their own AI models to research and enrich the DIGs they share with the public. Observers can explore these shared resources freely and, when they want to pursue their own inquiries or create new DIGs, bring their own models as well. This distributes the computational expense among those doing the work rather than making iDIG responsible for subsidizing AI usage.
 
