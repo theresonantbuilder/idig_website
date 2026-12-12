@@ -9,7 +9,22 @@ draft: false
 
 *From Attention to Intention. From Relevance to Resonance.*
 
-## The Beginning of an Experiment
+## Author's Note
+
+As I prepared for the public launch of i-DIG.io, I made a decision to change the initial scope of the experiment. While the underlying infrastructure is coming together, I've concluded that the quality of AI inference isn't yet strong enough to consistently deliver the kind of contextual discovery I envision. Rather than release an experience that doesn't meet that standard, I've decided to open iDIG to the public in a read-only capacity while I continue developing the inference engine.
+
+For this initial phase, I'll remain the sole curator, personally reviewing and refining the DIGs before they become publicly available. My intention is to build a growing, interconnected library of subjects and trails that people can explore, follow, and use to discover relationships between ideas. I suspect this is a valuable foundation to establish before opening the platform to public contributions.
+
+Over the next few months, I'll continue working with different models and approaches to improve the quality of enrichment and inference. The longer-term objective remains to allow observers and curators to explore their own subjects, create DIGs, and contribute to the growing knowledge network.
+
+I'm also beginning to experiment with another aspect of the iDIG model: whether relevant affiliate resources can help support the infrastructure without compromising the independence of discovery. This is an experiment, not a settled business model, and I'll have more to learn about how commercial relationships can coexist with the principles behind iDIG.
+
+For now, enjoy exploring the curated DIGs and tuning the feeds I've established. This is an evolving experiment, and an opportunity to help establish the foundation for something much larger.
+
+~ J. Paul Duplantis  
+Founder, i-DIG.io
+
+## The Beginning of the Experiment
 
 In early 2024, I decided to start building something. I had been experimenting with generative AI as a coding tool since 2022, but the emergence of vibe coding opened an entirely different possibility. I could move beyond imagining applications and begin building them myself.
 
@@ -212,19 +227,23 @@ There is a difficult question behind all of this: How do we make this sustainabl
 
 The existing web economy is largely built around attention. Platforms monetize engagement, personal data, and advertising, creating incentives to keep people consuming rather than discovering. A different kind of web requires a different economic foundation.
 
-iDIG explores an alternative through sponsorship, shared contribution, and economic participation. Rather than monetizing the attention of observers, the objective is to direct resources toward the people and infrastructure that make meaningful discovery possible.
-
-This is the model I am building toward, and not all of it is in place today. Observers can already bring their own Gemini key, and each invite still includes a few free DIGs that iDIG pays for. Sponsorship and revenue sharing are not built yet.
+iDIG is exploring an alternative through sponsorship, shared contribution, and economic participation. Rather than making the attention of observers the primary commodity, the objective is to direct resources toward the people and infrastructure that make meaningful discovery possible.
 
 Curators contribute their expertise, perspective, and intention, bringing their own AI models to research and enrich the DIGs they share with the public. Observers can explore these shared resources freely and, when they want to pursue their own inquiries or create new DIGs, bring their own models as well. This distributes the computational expense among those doing the work rather than making iDIG responsible for subsidizing AI usage.
 
+I'm also interested in exploring another possibility: whether commercial resources can become part of the discovery experience without determining its direction.
+
+For example, a DIG exploring robotics might naturally lead someone to a book, an educational resource, a specialized tool, or a product related to the subject. A trail exploring architecture might introduce resources that help someone take their interest further. These relationships create an opportunity to experiment with affiliate partnerships that connect commercial offerings to genuine interests and inquiries.
+
+This is an experiment I intend to pursue during the initial development of iDIG. The objective isn't to introduce advertising for its own sake or turn every discovery into a purchasing opportunity. It's to explore whether relevant resources can create economic value while remaining subordinate to the integrity of the subject and the observer's freedom to explore it. Affiliate relationships will be clearly identified, and commercial arrangements should never determine the conclusions, sources, or direction of a DIG or trail.
+
 Sponsorship provides another layer. Individuals, institutions, and organizations can support curators, discovery initiatives, and thematic trails that align with their interests. The resulting resources remain publicly accessible, while sponsorship revenue can be shared among the creators, infrastructure builders, and those responsible for sustaining the ecosystem. The value of a curator’s perspective may extend well beyond the relatively modest computational cost of producing it. That difference creates an opportunity for meaningful economic participation without placing ownership restrictions on the resulting knowledge.
 
-This economic distinction has implications beyond sustainability. By not assuming the cost of intelligence or depending on monetizing its consumption, iDIG reduces the economic pressure to influence what people explore, how they engage, or which pathways they follow. Its sustainability is tied instead to the value of the infrastructure and the contributions it helps bring together. This creates greater room for intellectual independence, allowing the interests of curators, observers, and the broader knowledge community to take precedence over the commercial interests of the infrastructure itself.
+These approaches introduce an important distinction. Commercial sustainability doesn't have to mean commercial influence. Whether through sponsorship or affiliate relationships, the economic opportunity should emerge from the value of discovery rather than the ability to direct it.
 
-This doesn’t mean iDIG is free from economic interests or potential conflicts. It means the business model is being designed to reduce the incentive to manipulate discovery. Commercial sustainability and intellectual independence need not be opposing forces. Sponsors can help finance the creation of knowledge pathways without controlling their conclusions or the observer’s experience. A portion of shared funding can also support emerging initiatives that might otherwise lack sponsorship, preserving room for curiosity beyond established commercial interests.
+This doesn't mean iDIG is free from economic interests or potential conflicts. It means the business model is being designed to recognize those conflicts and establish boundaries around them. Commercial sustainability and intellectual independence need not be opposing forces. Sponsors can help finance the creation of knowledge pathways, and relevant commercial resources can help support the infrastructure, without controlling conclusions or the observer's experience.
 
-The economics should reinforce the principles of the system where access should not require personal identity, individuals should retain agency, discovery should not be optimized for engagement, commercial interests remain separate from intellectual integrity, and intelligence should amplify human inquiry.
+The economics should reinforce the principles of the system: access should not require personal identity, individuals should retain agency, discovery should not be optimized for engagement, commercial interests should remain separate from intellectual integrity, and intelligence should amplify human inquiry.
 
 This is an evolving model, not a finished formula. Its sustainability will depend on finding people, organizations, and partners who recognize the value of investing in shared discovery rather than extracting value from attention.
 
