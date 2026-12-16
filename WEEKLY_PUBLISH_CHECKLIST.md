@@ -27,7 +27,7 @@ Copy this checklist each week. Fill in the blanks at the top before you start.
   ---
   ```
 - [ ] Paste final essay body below the frontmatter
-- [ ] Verify the post renders correctly at `/theresonantbuilders/[slug]`
+- [ ] Verify the post renders correctly at `/[slug]`
 
 ---
 
@@ -72,8 +72,8 @@ Example: `ep02-library-quest-essay.mp3`
   ```xml
   <item>
     <title>[Essay Title] — Listen to Essay</title>
-    <link>https://i-dig.io/theresonantbuilders/[slug]</link>
-    <guid isPermaLink="true">https://i-dig.io/theresonantbuilders/[slug]-essay</guid>
+    <link>https://theresonantbuilders.i-dig.io/[slug]</link>
+    <guid isPermaLink="true">https://theresonantbuilders.i-dig.io/[slug]-essay</guid>
     <pubDate>[Mon DD MMM YYYY 00:00:00 GMT]</pubDate>
     <description>[Summary]</description>
     <itunes:summary>[Summary]</itunes:summary>
@@ -87,8 +87,8 @@ Example: `ep02-library-quest-essay.mp3`
   ```xml
   <item>
     <title>[Essay Title] — AI Discussion</title>
-    <link>https://i-dig.io/theresonantbuilders/[slug]</link>
-    <guid isPermaLink="true">https://i-dig.io/theresonantbuilders/[slug]-discussion</guid>
+    <link>https://theresonantbuilders.i-dig.io/[slug]</link>
+    <guid isPermaLink="true">https://theresonantbuilders.i-dig.io/[slug]-discussion</guid>
     <pubDate>[Mon DD MMM YYYY 00:00:00 GMT]</pubDate>
     <description>[Summary]</description>
     <itunes:summary>[Summary]</itunes:summary>
@@ -110,7 +110,7 @@ Example: `ep02-library-quest-essay.mp3`
 - [ ] `git add .`
 - [ ] `git commit -m "publish: [Essay Title]"`
 - [ ] `git push` → Vercel auto-deploys
-- [ ] Verify live at `https://i-dig.io/theresonantbuilders/[slug]`
+- [ ] Verify live at `https://theresonantbuilders.i-dig.io/[slug]`
 
 ---
 
@@ -123,8 +123,8 @@ Example: `ep02-library-quest-essay.mp3`
   An AI-generated explainer for the essay "[Essay Title]" 
   from The Resonant Builders by J. Paul Duplantis.
 
-  Read the full essay: https://i-dig.io/theresonantbuilders/[slug]
-  Subscribe to The Resonant Builders: https://i-dig.io/theresonantbuilders
+  Read the full essay: https://theresonantbuilders.i-dig.io/[slug]
+  Subscribe to The Resonant Builders: https://theresonantbuilders.i-dig.io/
 
   [Summary]
   ```
@@ -140,11 +140,11 @@ Example: `ep02-library-quest-essay.mp3`
 - [ ] Create new post in Substack
 - [ ] Title: `[Essay Title]`
 - [ ] Paste essay body (copy from the .md file — remove markdown formatting)
-- [ ] Add header: *"This essay was originally published on [The Resonant Builders](https://i-dig.io/theresonantbuilders)"*
+- [ ] Add header: *"This essay was originally published on [The Resonant Builders](https://theresonantbuilders.i-dig.io/)"*
 - [ ] Add footer CTA:
   ```
   Listen to the essay, AI Discussion, and watch the Explainer Video at:
-  https://i-dig.io/theresonantbuilders/[slug]
+  https://theresonantbuilders.i-dig.io/[slug]
   ```
 - [ ] Add cover image if available
 - [ ] Schedule for publish date (Monday) or publish immediately
@@ -161,7 +161,7 @@ Example: `ep02-library-quest-essay.mp3`
   [Essay summary — 2-3 sentences max]
 
   Full essay + audio + AI discussion:
-  https://i-dig.io/theresonantbuilders/[slug]
+  https://theresonantbuilders.i-dig.io/[slug]
 
   #iDIG #ResonantBuilders #[relevant tags]
   ```
@@ -180,7 +180,7 @@ Example: `ep02-library-quest-essay.mp3`
 ---
 
 ## PODCAST DIRECTORY SUBMISSIONS
-*One-time setup only — do this once, never again. Your feed at `https://i-dig.io/podcast.xml` updates all directories automatically on every push.*
+*One-time setup only — do this once, never again. Your feed at `https://theresonantbuilders.i-dig.io/podcast.xml` updates all directories automatically on every push.*
 
 ### Tier 1 — Do first
 - [x ] **Apple Podcasts** — https://podcastsconnect.apple.com/u/1/en/signup *(24–48hr approval)*
@@ -202,7 +202,7 @@ Example: `ep02-library-quest-essay.mp3`
 - [ ] **Castbox** — https://castbox.fm/podcaster
 - [ ] **Pandora / SiriusXM** — Via AdsWizz *(requires approval)*
 
-> Your feed URL for all submissions: **https://i-dig.io/podcast.xml**
+> Your feed URL for all submissions: **https://theresonantbuilders.i-dig.io/podcast.xml**
 > You own this URL permanently. No platform can take it from you.
 
 ---

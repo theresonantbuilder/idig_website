@@ -1,4 +1,6 @@
-// Footer copied from iDIG Exploring (footer rule in build_pages.py CSS).
+import { ENGINE_ORIGIN } from '../lib/site';
+
+// The blog's own footer.
 export default function Footer() {
   return (
     <footer
@@ -11,7 +13,7 @@ export default function Footer() {
         font: '.9rem/1.6 ui-sans-serif,system-ui,sans-serif',
       }}
     >
-      i-DIG.io · No Accounts. No Tracking. Only Deep Inquiry.
+      The Resonant Builders · J. Paul Duplantis · <a href={`${ENGINE_ORIGIN}/`} style={{ color: '#1d4ed8', textDecoration: 'none' }}>Built by the maker of iDIG</a>
     </footer>
   );
 }

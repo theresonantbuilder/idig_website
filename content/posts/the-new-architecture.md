@@ -13,7 +13,7 @@ This essay is part of an ongoing series exploring the iDIG Protocol and the futu
 
 **"The New Architecture of Talent Alignment"** arrives on **Monday, May 4th.**
 
-If you haven't yet read the first essay in the series, start with [The Awakening](/theresonantbuilders/the-awakening) — it lays the foundation for everything that follows.
+If you haven't yet read the first essay in the series, start with [The Awakening](/the-awakening) — it lays the foundation for everything that follows.
 
 ---
 

@@ -186,7 +186,7 @@ export default function Post() {
 
           {/* Back link */}
           <button
-            onClick={() => navigate('/theresonantbuilders')}
+            onClick={() => navigate('/')}
             className="flex items-center text-slate-500 hover:text-amber-400 transition text-sm mb-8"
           >
             ← Back to The Resonant Builders

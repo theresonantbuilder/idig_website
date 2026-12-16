@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import { Switch, Route, useLocation } from 'wouter';
-import Moving from "./pages/Moving";
 import TheResonantBuilders from "./pages/TheResonantBuilders";
 import Post from "./pages/Post";
 
@@ -15,12 +14,9 @@ function App() {
     <>
       <ScrollToTop />
       <Switch>
-        {/* i-dig.io is the blog plus a "moving" page until the new site goes live. /movies and /exploring/* are proxied
-            by vercel.json rewrites and never reach this router. Any other address shows the moving page. */}
-        <Route path="/" component={Moving} />
-        <Route path="/theresonantbuilders" component={TheResonantBuilders} />
-        <Route path="/theresonantbuilders/:slug" component={Post} />
-        <Route component={Moving} />
+        {/* The blog is the whole site: the index at /, a post at /<slug>. The old /theresonantbuilders/... addresses are redirected in vercel.json. */}
+        <Route path="/" component={TheResonantBuilders} />
+        <Route path="/:slug" component={Post} />
       </Switch>
     </>
   );

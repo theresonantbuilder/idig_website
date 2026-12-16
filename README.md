@@ -117,7 +117,7 @@ All media files are hosted sovereignly on Backblaze B2. Platforms (Spotify, Appl
 ## Podcast
 
 ### Feed
-- **Feed URL:** `https://i-dig.io/podcast.xml`
+- **Feed URL:** `https://theresonantbuilders.i-dig.io/podcast.xml`
 - **Feed file:** `public/podcast.xml`
 - iTunes-compatible RSS; episode `<enclosure>` URLs point to Backblaze B2 files
 - When adding a new essay, add two new `<item>` blocks to `podcast.xml`: one `full` (Listen to Essay) and one `bonus` (AI Discussion)
@@ -151,8 +151,8 @@ src/
   pages/
     HomeSignalDriven.tsx      # / — homepage
     AboutPaul.tsx             # /about
-    TheResonantBuilders.tsx   # /theresonantbuilders — post index
-    Post.tsx                  # /theresonantbuilders/:slug — single post
+    TheResonantBuilders.tsx   # / — post index
+    Post.tsx                  # /:slug — single post
   components/
     MediaPlayer.tsx           # Inline audio/video player with track tabs
     AudioDropdown.tsx         # Legacy dropdown player (unused)

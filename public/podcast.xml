@@ -5,11 +5,11 @@
   xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>The Resonant Builders</title>
-    <link>https://i-dig.io/theresonantbuilders</link>
+    <link>https://theresonantbuilders.i-dig.io/</link>
     <description>A weekly essay series — and companion audio — exploring the Observer Resonance movement. Each essay asks whether Hilbert Space vectors can replace attention capture as the architecture of human communication. Hosted by J. Paul Duplantis, founder of i-DIG.io and author of the forthcoming manifesto We The Resonant Builders.</description>
     <language>en-us</language>
     <managingEditor>paul@i-dig.io (J. Paul Duplantis)</managingEditor>
-    <atom:link href="https://i-dig.io/podcast.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://theresonantbuilders.i-dig.io/podcast.xml" rel="self" type="application/rss+xml"/>
 
     <itunes:author>J. Paul Duplantis</itunes:author>
     <itunes:email>paul@i-dig.io</itunes:email>
@@ -24,7 +24,7 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <itunes:image href="https://i-dig.io/podcast-cover.jpg"/>
+    <itunes:image href="https://theresonantbuilders.i-dig.io/podcast-cover.jpg"/>
     <copyright>© 2026 J. Paul Duplantis. All rights reserved.</copyright>
 
     <!-- ============================================================
@@ -34,16 +34,16 @@
 
     <item>
       <title>[Essay Title] — Listen to Essay</title>
-      <link>https://i-dig.io/theresonantbuilders/[slug]</link>
+      <link>https://theresonantbuilders.i-dig.io/[slug]</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/[slug]-essay</guid>
       <pubDate>[Day, DD Mon YYYY 00:00:00 GMT]</pubDate>
       <description><![CDATA[
         [Essay summary.]
 
         Read the full essay, watch the AI explainer video, and join the conversation at:
-        https://i-dig.io/theresonantbuilders/[slug]
+        https://theresonantbuilders.i-dig.io/[slug]
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>[Essay summary.]</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -54,7 +54,7 @@
 
     <item>
       <title>[Essay Title] — AI Discussion</title>
-      <link>https://i-dig.io/theresonantbuilders/[slug]</link>
+      <link>https://theresonantbuilders.i-dig.io/[slug]</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/[slug]-discussion</guid>
       <pubDate>[Day, DD Mon YYYY 00:00:00 GMT]</pubDate>
       <description><![CDATA[
@@ -62,9 +62,9 @@
         the ideas, implications, and questions the essay raises.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/[slug]
+        https://theresonantbuilders.i-dig.io/[slug]
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>An AI-generated discussion exploring the ideas in "[Essay Title]."</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -78,7 +78,7 @@
     <!-- EPISODE 19 — As We May Choose: Listen to Essay -->
     <item>
       <title>As We May Choose — Read by J. Paul Duplantis</title>
-      <link>https://i-dig.io/theresonantbuilders/as-we-may-choose</link>
+      <link>https://theresonantbuilders.i-dig.io/as-we-may-choose</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/as-we-may-choose-essay</guid>
       <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -93,9 +93,9 @@
 
         Read the full essay, listen to the Gemini Notebook AI debate, watch the video explainer,
         and join the conversation at:
-        https://i-dig.io/theresonantbuilders/as-we-may-choose
+        https://theresonantbuilders.i-dig.io/as-we-may-choose
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>Vannevar Bush imagined technology that would extend human thought. Eighty years later we've solved the problem of finding information — and lost the trail. A case for building communication technology that reveals the path instead of quietly redirecting it.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -107,7 +107,7 @@
     <!-- EPISODE 20 — As We May Choose: Gemini Notebook AI Debate -->
     <item>
       <title>As We May Choose — Gemini Notebook AI Debate</title>
-      <link>https://i-dig.io/theresonantbuilders/as-we-may-choose</link>
+      <link>https://theresonantbuilders.i-dig.io/as-we-may-choose</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/as-we-may-choose-discussion</guid>
       <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -117,9 +117,9 @@
         the person following it.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/as-we-may-choose
+        https://theresonantbuilders.i-dig.io/as-we-may-choose
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Gemini Notebook AI debate on As We May Choose — associative trails, algorithmic influence, and reclaiming agency over discovery.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -131,16 +131,16 @@
     <!-- EPISODE 21 — As We May Choose: Gemini Notebook Video Explainer -->
     <item>
       <title>As We May Choose — Gemini Notebook Video Explainer</title>
-      <link>https://i-dig.io/theresonantbuilders/as-we-may-choose</link>
+      <link>https://theresonantbuilders.i-dig.io/as-we-may-choose</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/as-we-may-choose-video</guid>
       <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
         A Gemini Notebook-generated video explainer for the essay "As We May Choose."
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/as-we-may-choose
+        https://theresonantbuilders.i-dig.io/as-we-may-choose
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Gemini Notebook-generated video explainer for As We May Choose.</itunes:summary>
       <itunes:episode>21</itunes:episode>
@@ -151,7 +151,7 @@
     <!-- EPISODE 16 — For Those Who Hate AI: Listen to Essay -->
     <item>
       <title>For Those Who Hate AI: In Defense of Human Agency — Read by J. Paul Duplantis</title>
-      <link>https://i-dig.io/theresonantbuilders/for-those-who-hate-ai</link>
+      <link>https://theresonantbuilders.i-dig.io/for-those-who-hate-ai</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/for-those-who-hate-ai-essay</guid>
       <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -163,9 +163,9 @@
         Read by J. Paul Duplantis.
 
         Read the full essay, watch the Gemini video explainer, and join the conversation at:
-        https://i-dig.io/theresonantbuilders/for-those-who-hate-ai
+        https://theresonantbuilders.i-dig.io/for-those-who-hate-ai
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>The backlash against generative AI often mistakes the tool for the hand that wields it. A case for treating AI as a paintbrush rather than a thief.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -177,7 +177,7 @@
     <!-- EPISODE 17 — For Those Who Hate AI: Gemini Notebook Debate -->
     <item>
       <title>For Those Who Hate AI: In Defense of Human Agency — Gemini Notebook Debate</title>
-      <link>https://i-dig.io/theresonantbuilders/for-those-who-hate-ai</link>
+      <link>https://theresonantbuilders.i-dig.io/for-those-who-hate-ai</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/for-those-who-hate-ai-discussion</guid>
       <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -186,9 +186,9 @@
         and whether hating the technology is a distraction from what it could become.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/for-those-who-hate-ai
+        https://theresonantbuilders.i-dig.io/for-those-who-hate-ai
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Gemini Notebook debate on For Those Who Hate AI — training data, human agency, and centralized AI control.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -200,7 +200,7 @@
     <!-- EPISODE 18 — For Those Who Hate AI: Gemini Video Explainer -->
     <item>
       <title>For Those Who Hate AI: In Defense of Human Agency — Gemini Video Explainer</title>
-      <link>https://i-dig.io/theresonantbuilders/for-those-who-hate-ai</link>
+      <link>https://theresonantbuilders.i-dig.io/for-those-who-hate-ai</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/for-those-who-hate-ai-video</guid>
       <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -208,9 +208,9 @@
         of Human Agency."
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/for-those-who-hate-ai
+        https://theresonantbuilders.i-dig.io/for-those-who-hate-ai
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Gemini-generated video explainer for For Those Who Hate AI: In Defense of Human Agency.</itunes:summary>
       <itunes:episode>18</itunes:episode>
@@ -221,7 +221,7 @@
     <!-- EPISODE 13 — The Geometry of Stories and Discovery: Audio Narration -->
     <item>
       <title>The Geometry of Stories and Discovery — Audio Narration by Eleven Labs</title>
-      <link>https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery</link>
+      <link>https://theresonantbuilders.i-dig.io/the-geometry-of-stories-and-discovery</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery-essay</guid>
       <pubDate>Sun, 29 Jun 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -232,9 +232,9 @@
         Audio narration produced with Eleven Labs.
 
         Read the full essay, preview the live demo, and join the conversation at:
-        https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery
+        https://theresonantbuilders.i-dig.io/the-geometry-of-stories-and-discovery
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>iDIG Movies is a film discovery experience built on the idea that the right film finds you — not through what's popular or trending, but through what resonates with who you are and how you're feeling right now.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -246,7 +246,7 @@
     <!-- EPISODE 14 — The Geometry of Stories and Discovery: AI Discussion -->
     <item>
       <title>The Geometry of Stories and Discovery — AI Discussion by Notebook LM</title>
-      <link>https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery</link>
+      <link>https://theresonantbuilders.i-dig.io/the-geometry-of-stories-and-discovery</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery-discussion</guid>
       <pubDate>Sun, 29 Jun 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -256,9 +256,9 @@
         and the community protocol behind iDIG Movies.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery
+        https://theresonantbuilders.i-dig.io/the-geometry-of-stories-and-discovery
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Notebook LM discussion of The Geometry of Stories and Discovery — resonance-driven film discovery, Hilbert space vectors, thematic trails, observer agency, and the community protocol behind iDIG Movies.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -270,7 +270,7 @@
     <!-- EPISODE 15 — The Geometry of Stories and Discovery: Preview Live Demo -->
     <item>
       <title>The Geometry of Stories and Discovery — Preview Live Demo</title>
-      <link>https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery</link>
+      <link>https://theresonantbuilders.i-dig.io/the-geometry-of-stories-and-discovery</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery-video</guid>
       <pubDate>Sun, 29 Jun 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -279,9 +279,9 @@
         "The Geometry of Stories and Discovery."
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/the-geometry-of-stories-and-discovery
+        https://theresonantbuilders.i-dig.io/the-geometry-of-stories-and-discovery
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A video walkthrough of the live iDIG Movies demo — thematic trails, resonance scoring, and Story Pathways in action.</itunes:summary>
       <itunes:episode>15</itunes:episode>
@@ -292,7 +292,7 @@
     <!-- EPISODE 10 — The Geometry of Intent: Audio Narration -->
     <item>
       <title>The Geometry of Intent: Why Builders Should Design for Meaning, Not Keywords — Audio Narration by Eleven Labs</title>
-      <link>https://i-dig.io/theresonantbuilders/the-geometry-of-intent</link>
+      <link>https://theresonantbuilders.i-dig.io/the-geometry-of-intent</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-geometry-of-intent-essay</guid>
       <pubDate>Sat, 13 Jun 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -304,9 +304,9 @@
         Audio narration produced with Eleven Labs.
 
         Read the full essay, watch the cinematic overview, and join the conversation at:
-        https://i-dig.io/theresonantbuilders/the-geometry-of-intent
+        https://theresonantbuilders.i-dig.io/the-geometry-of-intent
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>Search tools treat human queries like compliance checks — match the exact keyword or the gate slams shut. Vector embeddings and the geometry of Hilbert space offer builders a different foundation where context outweighs keywords.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -318,7 +318,7 @@
     <!-- EPISODE 11 — The Geometry of Intent: Podcasters Breakdown -->
     <item>
       <title>The Geometry of Intent: Why Builders Should Design for Meaning, Not Keywords — Podcasters Breakdown by Notebook LM</title>
-      <link>https://i-dig.io/theresonantbuilders/the-geometry-of-intent</link>
+      <link>https://theresonantbuilders.i-dig.io/the-geometry-of-intent</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-geometry-of-intent-discussion</guid>
       <pubDate>Sat, 13 Jun 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -328,9 +328,9 @@
         design discovery tools around the geometry of meaning instead of keyword matching.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/the-geometry-of-intent
+        https://theresonantbuilders.i-dig.io/the-geometry-of-intent
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Notebook LM podcasters breakdown of The Geometry of Intent — vector embeddings, Hilbert space, and designing discovery tools around meaning instead of keywords.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -342,7 +342,7 @@
     <!-- EPISODE 12 — The Geometry of Intent: Cinematic Overview -->
     <item>
       <title>The Geometry of Intent: Why Builders Should Design for Meaning, Not Keywords — Cinematic Overview by Notebook LM</title>
-      <link>https://i-dig.io/theresonantbuilders/the-geometry-of-intent</link>
+      <link>https://theresonantbuilders.i-dig.io/the-geometry-of-intent</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-geometry-of-intent-video</guid>
       <pubDate>Sat, 13 Jun 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -352,9 +352,9 @@
         and societal examples.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/the-geometry-of-intent
+        https://theresonantbuilders.i-dig.io/the-geometry-of-intent
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Notebook LM cinematic overview of The Geometry of Intent — vector embeddings, Hilbert space, and the geometry of intent across professional, systemic, emotional, and societal examples.</itunes:summary>
       <itunes:episode>12</itunes:episode>
@@ -365,7 +365,7 @@
     <!-- EPISODE 7 — McLuhan, AI, and the Architecture of Agency: Audio Narration -->
     <item>
       <title>McLuhan, AI, and the Architecture of Agency — Audio Narration by Eleven Labs</title>
-      <link>https://i-dig.io/theresonantbuilders/mcluhan-ai-agency</link>
+      <link>https://theresonantbuilders.i-dig.io/mcluhan-ai-agency</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/mcluhan-ai-agency-essay</guid>
       <pubDate>Mon, 25 May 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -377,9 +377,9 @@
         Audio narration produced with Eleven Labs.
 
         Read the full essay, watch the cinematic overview, and join the conversation at:
-        https://i-dig.io/theresonantbuilders/mcluhan-ai-agency
+        https://theresonantbuilders.i-dig.io/mcluhan-ai-agency
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>McLuhan predicted that the computer would extend our central nervous system in a global embrace. Today's AI fulfills that prophecy — and his framework is a diagnostic map for builders who want to preserve human agency.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -391,7 +391,7 @@
     <!-- EPISODE 8 — McLuhan, AI, and the Architecture of Agency: Podcasters Breakdown -->
     <item>
       <title>McLuhan, AI, and the Architecture of Agency — Podcasters Breakdown by Notebook LM</title>
-      <link>https://i-dig.io/theresonantbuilders/mcluhan-ai-agency</link>
+      <link>https://theresonantbuilders.i-dig.io/mcluhan-ai-agency</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/mcluhan-ai-agency-discussion</guid>
       <pubDate>Mon, 25 May 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -401,9 +401,9 @@
         and the mandate for resonant builders.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/mcluhan-ai-agency
+        https://theresonantbuilders.i-dig.io/mcluhan-ai-agency
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Notebook LM podcasters breakdown of McLuhan, AI, and the Architecture of Agency — auto-amputation, the narcosis of automation, counter-environments, and the mandate for resonant builders.</itunes:summary>
       <itunes:duration>0:00</itunes:duration>
@@ -415,7 +415,7 @@
     <!-- EPISODE 9 — McLuhan, AI, and the Architecture of Agency: Cinematic Overview -->
     <item>
       <title>McLuhan, AI, and the Architecture of Agency — Cinematic Overview by Notebook LM</title>
-      <link>https://i-dig.io/theresonantbuilders/mcluhan-ai-agency</link>
+      <link>https://theresonantbuilders.i-dig.io/mcluhan-ai-agency</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/mcluhan-ai-agency-video</guid>
       <pubDate>Mon, 25 May 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -424,9 +424,9 @@
         effect, counter-environments, and the invitation to resonant builders.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/mcluhan-ai-agency
+        https://theresonantbuilders.i-dig.io/mcluhan-ai-agency
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>A Notebook LM cinematic overview of McLuhan, AI, and the Architecture of Agency — the nervous system metaphor, auto-amputation, counter-environments, and the invitation to resonant builders.</itunes:summary>
       <itunes:episode>9</itunes:episode>
@@ -437,7 +437,7 @@
     <!-- EPISODE 3 — The Fractal Escape: Listen to Essay -->
     <item>
       <title>The Fractal Escape: From Doom Scrolling to Zoom Scrolling — Listen to Essay</title>
-      <link>https://i-dig.io/theresonantbuilders/the-fractal-escape</link>
+      <link>https://theresonantbuilders.i-dig.io/the-fractal-escape</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-fractal-escape-essay</guid>
       <pubDate>Tue, 28 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -450,9 +450,9 @@
         Trust Protocol designed to keep the geometry sovereign.
 
         Read the full essay, watch the AI explainer video, and join the conversation at:
-        https://i-dig.io/theresonantbuilders/the-fractal-escape
+        https://theresonantbuilders.i-dig.io/the-fractal-escape
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>Doom scrolling hijacks the primordial brain with micro-shocks. Zoom scrolling offers a way out — navigating information as a fractal geometry of resonance rather than a flat feed of noise.</itunes:summary>
       <itunes:episode>3</itunes:episode>
@@ -463,7 +463,7 @@
     <!-- EPISODE 4 — The Fractal Escape: AI Discussion -->
     <item>
       <title>The Fractal Escape: From Doom Scrolling to Zoom Scrolling — AI Discussion</title>
-      <link>https://i-dig.io/theresonantbuilders/the-fractal-escape</link>
+      <link>https://theresonantbuilders.i-dig.io/the-fractal-escape</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-fractal-escape-discussion</guid>
       <pubDate>Tue, 28 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -473,9 +473,9 @@
         Social Worker Alignment, Zoom scrolling for the public square, and the Trust Protocol.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/the-fractal-escape
+        https://theresonantbuilders.i-dig.io/the-fractal-escape
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>An AI-generated discussion exploring the ideas in The Fractal Escape — the primordial brain, Hilbert Space navigation, iDIG Movies, Social Worker Alignment, and the Trust Protocol.</itunes:summary>
       <itunes:episode>4</itunes:episode>
@@ -486,7 +486,7 @@
     <!-- EPISODE 5 — The Fractal Escape: Video Explainer -->
     <item>
       <title>The Fractal Escape: From Doom Scrolling to Zoom Scrolling — Video Explainer</title>
-      <link>https://i-dig.io/theresonantbuilders/the-fractal-escape</link>
+      <link>https://theresonantbuilders.i-dig.io/the-fractal-escape</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-fractal-escape-video</guid>
       <pubDate>Tue, 28 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -495,9 +495,9 @@
         navigation, iDIG Movies, Social Worker Alignment, and the Trust Protocol.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/the-fractal-escape
+        https://theresonantbuilders.i-dig.io/the-fractal-escape
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>An AI-generated video explainer for The Fractal Escape — Hilbert Space navigation, iDIG Movies, Social Worker Alignment, and the Trust Protocol.</itunes:summary>
       <itunes:episode>5</itunes:episode>
@@ -508,7 +508,7 @@
     <!-- EPISODE 1 — The Awakening: Listen to Essay -->
     <item>
       <title>The Awakening: Tuning into the Signal of Human Potential — Listen to Essay</title>
-      <link>https://i-dig.io/theresonantbuilders/the-awakening</link>
+      <link>https://theresonantbuilders.i-dig.io/the-awakening</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-awakening-essay</guid>
       <pubDate>Mon, 14 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -520,9 +520,9 @@
         must be built on resonance, not capture.
 
         Read the full essay, watch the AI explainer video, and join the conversation at:
-        https://i-dig.io/theresonantbuilders/the-awakening
+        https://theresonantbuilders.i-dig.io/the-awakening
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>We are living through the slow decay of digital platforms — but something is stirring. A 20-year journey into observer resonance, Hilbert Space vectors, and the iDIG protocol.</itunes:summary>
       <itunes:episode>1</itunes:episode>
@@ -533,7 +533,7 @@
     <!-- EPISODE 2 — The Awakening: AI Discussion -->
     <item>
       <title>The Awakening: Tuning into the Signal of Human Potential — AI Discussion</title>
-      <link>https://i-dig.io/theresonantbuilders/the-awakening</link>
+      <link>https://theresonantbuilders.i-dig.io/the-awakening</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-awakening-discussion</guid>
       <pubDate>Mon, 14 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -543,9 +543,9 @@
         and what it means to build for observer resonance.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/the-awakening
+        https://theresonantbuilders.i-dig.io/the-awakening
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>An AI-generated discussion exploring the ideas in The Awakening — enshittification, Quantum Social Science, Hilbert Space vectors, and building for observer resonance.</itunes:summary>
       <itunes:episode>2</itunes:episode>
@@ -556,7 +556,7 @@
     <!-- EPISODE 6 — The Awakening: Video Explainer -->
     <item>
       <title>The Awakening: Tuning into the Signal of Human Potential — Video Explainer</title>
-      <link>https://i-dig.io/theresonantbuilders/the-awakening</link>
+      <link>https://theresonantbuilders.i-dig.io/the-awakening</link>
       <guid isPermaLink="false">https://i-dig.io/theresonantbuilders/the-awakening-video</guid>
       <pubDate>Mon, 14 Apr 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
@@ -565,9 +565,9 @@
         Hilbert Space vectors, and what it means to build for observer resonance.
 
         Read the full essay at:
-        https://i-dig.io/theresonantbuilders/the-awakening
+        https://theresonantbuilders.i-dig.io/the-awakening
 
-        Subscribe to The Resonant Builders at https://i-dig.io/theresonantbuilders
+        Subscribe to The Resonant Builders at https://theresonantbuilders.i-dig.io/
       ]]></description>
       <itunes:summary>An AI-generated video explainer for The Awakening — enshittification, Quantum Social Science, Hilbert Space vectors, and building for observer resonance.</itunes:summary>
       <itunes:episode>6</itunes:episode>

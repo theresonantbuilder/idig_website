@@ -2,16 +2,16 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>The Resonant Builders — Essays &amp; Ideas</title>
-    <link>https://i-dig.io/theresonantbuilders</link>
+    <link>https://theresonantbuilders.i-dig.io/</link>
     <description>Exploring how quantum-informed signal models can reshape the way we communicate — commercially, socially, and culturally.</description>
     <language>en-us</language>
     <managingEditor>paul@i-dig.io (J. Paul Duplantis)</managingEditor>
     <webMaster>paul@i-dig.io</webMaster>
-    <atom:link href="https://i-dig.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://theresonantbuilders.i-dig.io/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
       <title>For Those Who Hate AI: In Defense of Human Agency</title>
-      <link>https://i-dig.io/theresonantbuilders/for-those-who-hate-ai</link>
+      <link>https://theresonantbuilders.i-dig.io/for-those-who-hate-ai</link>
       <guid>https://i-dig.io/theresonantbuilders/for-those-who-hate-ai</guid>
       <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
       <description>The backlash against generative AI often mistakes the tool for the hand that wields it. A case for treating AI as a paintbrush rather than a thief — why training data isn't theft, and why hating the tech is a distraction from what it could become.</description>
@@ -19,7 +19,7 @@
 
     <item>
       <title>Library Quest: A Walk Through Resonance</title>
-      <link>https://i-dig.io/theresonantbuilders/library-quest</link>
+      <link>https://theresonantbuilders.i-dig.io/library-quest</link>
       <guid>https://i-dig.io/theresonantbuilders/library-quest</guid>
       <pubDate>Thu, 17 Apr 2026 00:00:00 GMT</pubDate>
       <description>A narrative manifesto for the iDIG Protocol — from searching a box to navigating a resonant field. What happens when a library becomes a physical manifestation of Hilbert Space?</description>
@@ -27,7 +27,7 @@
 
     <item>
       <title>The New Architecture of Talent Alignment</title>
-      <link>https://i-dig.io/theresonantbuilders/the-new-architecture</link>
+      <link>https://theresonantbuilders.i-dig.io/the-new-architecture</link>
       <guid>https://i-dig.io/theresonantbuilders/the-new-architecture</guid>
       <pubDate>Thu, 17 Apr 2026 00:00:00 GMT</pubDate>
       <description>HiringSignals.ai is not a new hiring tool — it is a living laboratory for how open-source protocols can align human potential with opportunity.</description>
@@ -35,7 +35,7 @@
 
     <item>
       <title>The Awakening: Tuning into the Signal of Human Potential</title>
-      <link>https://i-dig.io/theresonantbuilders/the-awakening</link>
+      <link>https://theresonantbuilders.i-dig.io/the-awakening</link>
       <guid>https://i-dig.io/theresonantbuilders/the-awakening</guid>
       <pubDate>Mon, 14 Apr 2026 00:00:00 GMT</pubDate>
       <description>We are living through the slow decay of digital platforms—but something is stirring. A 20-year journey into observer resonance, Hilbert Space vectors, and the iDIG protocol.</description>

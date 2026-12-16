@@ -1,14 +1,12 @@
-import { EXPLORING_ORIGIN } from '../lib/site';
+import { ENGINE_ORIGIN, SPOTIFY_SHOW } from '../lib/site';
 
-// Header and menu copied from iDIG Exploring (idig_exploring/dev_server/build_pages.py + build_home.py) so the blog looks the same.
-// Exploring's pages are plain links (real page loads); only The Resonant Builders is this site.
+// The blog's own header and menu. Its only link to the engine is the last item.
 const MENU = [
-  { label: 'About',                 href: `${EXPLORING_ORIGIN}/about/` },
-  { label: 'Settings & usage',      href: `${EXPLORING_ORIGIN}/settings/` },
-  { label: 'Export',                href: `${EXPLORING_ORIGIN}/explorations/?export=1` },
-  { label: 'Import',                href: `${EXPLORING_ORIGIN}/explorations/?import=1` },
-  { label: 'The Resonant Builders', href: '/theresonantbuilders' },
-  { label: 'License the Engine',    href: `${EXPLORING_ORIGIN}/license/` },
+  { label: 'Essays',                    href: '/' },
+  { label: 'Listen on Spotify',         href: SPOTIFY_SHOW },
+  { label: 'Article RSS',               href: '/feed.xml' },
+  { label: 'Podcast RSS',               href: '/podcast.xml' },
+  { label: 'iDIG, the discovery engine', href: `${ENGINE_ORIGIN}/` },
 ];
 
 const CSS = `
@@ -16,9 +14,10 @@ const CSS = `
 .site-nav *{box-sizing:border-box}
 .site-nav-inner{max-width:1224px;margin:0 auto;height:80px;padding:0 24px;display:flex;align-items:center;justify-content:space-between;position:relative}
 .site-nav .logo{font-weight:700;font-size:1.5rem;letter-spacing:-.025em;color:#1e293b;text-decoration:none;white-space:nowrap}
-.site-nav .logo span{color:#2563eb}
-@media(min-width:900px){.site-nav .logo{font-size:1.875rem}}
-@media(max-width:520px){.site-nav .logo{font-size:1.3rem}}
+.site-nav .logo span{color:#d97706}
+.site-nav .logo .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#f59e0b;box-shadow:0 0 8px #f59e0b;margin-right:10px;vertical-align:middle;position:relative;top:-2px}
+@media(min-width:900px){.site-nav .logo{font-size:1.75rem}}
+@media(max-width:520px){.site-nav .logo{font-size:1.1rem}.site-nav .logo .dot{margin-right:7px}}
 .site-nav .hdr-tagline{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;white-space:nowrap;text-align:center;font-size:1rem;font-weight:600;letter-spacing:.01em;color:#5b6676}
 @media(max-width:700px){.site-nav .hdr-tagline{display:none}}
 .site-nav details.menu{position:relative}
@@ -37,9 +36,9 @@ export default function NavBar() {
       <style>{CSS}</style>
       <div className="site-nav-inner">
         <div className="nav-left">
-          <a className="logo" href={`${EXPLORING_ORIGIN}/`}>i-DIG<span>.io</span></a>
+          <a className="logo" href="/" aria-label="The Resonant Builders, home"><i className="dot" />The <span>Resonant</span> Builders</a>
         </div>
-        <p className="hdr-tagline">Optimized for Intention, not Attention</p>
+        <p className="hdr-tagline">Essays on Observer Resonance</p>
         <details className="menu">
           <summary aria-label="Menu"><span /><span /><span /></summary>
           <nav>

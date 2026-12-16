@@ -201,7 +201,7 @@ export default function TheResonantBuilders() {
                 return (
                   <div
                     key={post.slug}
-                    onClick={() => navigate(`/theresonantbuilders/${post.slug}`)}
+                    onClick={() => navigate(`/${post.slug}`)}
                     className="relative text-left bg-white border border-slate-100 rounded-xl p-6 hover:shadow-md hover:border-amber-200 transition group cursor-pointer"
                   >
                     <div className="flex items-center justify-between mb-4">
