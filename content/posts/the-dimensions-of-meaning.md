@@ -157,7 +157,9 @@ iDIG operates without conventional user accounts or sign-ups. Instead, access is
 
 Saved DIGs and filters are associated with that key rather than a particular device, allowing the same collection to be accessed across browsers and devices. Individual AI API keys remain on the user's device.
 
-There are trade-offs. The Observer Key is the only way to return to a saved collection, and there is no email-based recovery. Hosting providers maintain standard server logs, saved information resides in a database under its anonymous identifier, and searches pass through the AI and search services that perform the research.
+I've taken this principle a step further. What you save is encrypted before it reaches the database, so what sits there is unreadable to anyone who might get into it. Today the server holds the key that unlocks it, which means this isn't yet end-to-end encryption. That is where I intend to take it: a design where the key stays with you and what I store is something I couldn't read if I tried.
+
+There are trade-offs. There is no email-based recovery. If you lose your Observer Key, the way back is a recovery question you set up yourself: you choose a name, write your own question, and give an answer only you would know. Hosting providers maintain standard server logs, and searches pass through the AI and search services that perform the research.
 
 The promise isn't that information never passes through another service. It's that iDIG doesn't need to know who someone is to provide access, and it isn't designed to build a behavioral profile around that person.
 
