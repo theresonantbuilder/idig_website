@@ -5,6 +5,7 @@ type: "essay"
 summary: "What if discovery began with the intention of the person exploring, not an algorithm's idea of what is relevant? An experiment in resonance, trails and dimensions, and in building a discovery tool with no accounts, no tracking and no optimizing for engagement."
 tags: ["iDIG", "resonance", "intention", "discovery", "agency", "privacy", "builders"]
 draft: false
+hideRecap: true
 ---
 
 *A new architecture for discovery*

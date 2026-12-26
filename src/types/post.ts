@@ -15,6 +15,7 @@ export interface Post {
   videoLabel?: string;
   tags?: string[];
   draft?: boolean;
+  hideRecap?: boolean;
 }
 
 export interface PostMeta extends Omit<Post, 'content'> {}

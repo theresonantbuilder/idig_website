@@ -56,6 +56,7 @@ function parsePost(raw: string, slug: string): Post {
     videoLabel:    data.videoLabel    as string | undefined,
     tags:     (data.tags     as string[]) ?? [],
     draft:    data.draft === 'true' || data.draft === true,
+    hideRecap: data.hideRecap === 'true' || data.hideRecap === true,  // keeps the summary for link previews and sharing, but does not show the Recap box above the text
   };
 }
 

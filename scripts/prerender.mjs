@@ -43,7 +43,7 @@ const posts = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => {
   const { data, content } = frontmatter(fs.readFileSync(path.join(dir, f), 'utf8'));
   return {
     slug: f.replace(/\.md$/, ''), title: data.title || 'Untitled', date: data.date || '', type: data.type || 'essay', summary: data.summary || '',
-    tags: data.tags || [], draft: data.draft === 'true' || data.draft === true, html: marked.parse(content),
+    tags: data.tags || [], draft: data.draft === 'true' || data.draft === true, hideRecap: data.hideRecap === 'true' || data.hideRecap === true, html: marked.parse(content),
   };
 }).filter((p) => !p.draft && p.date).sort((a, b) => new Date(b.date) - new Date(a.date));
 
@@ -88,7 +88,7 @@ for (const p of posts) {
   const description = clip(p.summary || p.title, 200);
   fs.writeFileSync(path.join(DIST, `${p.slug}.html`), page({  // served at /<slug> by vercel.json's cleanUrls
     title: `${p.title} | ${NAME}`, description, url, type: 'article', published: p.date,
-    body: `${nav}<article><h1>${esc(p.title)}</h1><p><small>${longDate(p.date)} · ${AUTHOR}</small></p>${p.summary ? `<p><em>${esc(p.summary)}</em></p>` : ''}${p.html}</article>`,
+    body: `${nav}<article><h1>${esc(p.title)}</h1><p><small>${longDate(p.date)} · ${AUTHOR}</small></p>${p.summary && !p.hideRecap ? `<p><em>${esc(p.summary)}</em></p>` : ''}${p.html}</article>`,
     ld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description, datePublished: p.date, dateModified: p.date, author,
           mainEntityOfPage: url, url, image: IMAGE, keywords: p.tags.join(', '), isPartOf: { '@type': 'Blog', name: NAME, url: `${SITE}/` } },
   }));
