@@ -1,6 +1,6 @@
 import { ENGINE_ORIGIN, SPOTIFY_SHOW } from '../lib/site';
 
-// The blog's own header and menu. Its only link to the engine is the last item.
+// The blog's own header and menu. It links to the engine from the byline and the last menu item.
 const MENU = [
   { label: 'Essays',                    href: '/' },
   { label: 'Listen on Spotify',         href: SPOTIFY_SHOW },
@@ -18,8 +18,13 @@ const CSS = `
 .site-nav .logo .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#f59e0b;box-shadow:0 0 8px #f59e0b;margin-right:10px;vertical-align:middle;position:relative;top:-2px}
 @media(min-width:900px){.site-nav .logo{font-size:1.75rem}}
 @media(max-width:520px){.site-nav .logo{font-size:1.1rem}.site-nav .logo .dot{margin-right:7px}}
+.site-nav .nav-left{display:flex;align-items:baseline;gap:10px}
+.site-nav .byline{font-size:.875rem;color:#5b6676;text-decoration:none;white-space:nowrap}
+.site-nav .byline span{color:#1d4ed8;font-weight:600}
+.site-nav .byline:hover span{text-decoration:underline}
+@media(max-width:520px){.site-nav .nav-left{flex-direction:column;align-items:flex-start;gap:0}.site-nav .byline{font-size:.75rem;margin-left:15px}}
 .site-nav .hdr-tagline{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;white-space:nowrap;text-align:center;font-size:1rem;font-weight:600;letter-spacing:.01em;color:#5b6676}
-@media(max-width:700px){.site-nav .hdr-tagline{display:none}}
+@media(max-width:1099px){.site-nav .hdr-tagline{display:none}}
 .site-nav details.menu{position:relative}
 .site-nav details.menu summary{list-style:none;cursor:pointer;width:40px;height:40px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;border-radius:8px}
 .site-nav details.menu summary::-webkit-details-marker{display:none}
@@ -37,6 +42,7 @@ export default function NavBar() {
       <div className="site-nav-inner">
         <div className="nav-left">
           <a className="logo" href="/" aria-label="The Resonant Builders, home"><i className="dot" />The <span>Resonant</span> Builders</a>
+          <a className="byline" href={`${ENGINE_ORIGIN}/`}>by <span>i-DIG.io</span></a>
         </div>
         <p className="hdr-tagline">Essays on Observer Resonance</p>
         <details className="menu">
