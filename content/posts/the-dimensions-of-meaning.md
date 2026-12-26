@@ -22,7 +22,7 @@ The majority of the features and concepts described in this essay are already ac
 
 ## The Beginning of the Experiment
 
-In early 2024, I decided to start building something. I had been experimenting with generative AI since 2022, but the emergence of vibe coding opened an entirely different possibility. I could move beyond imagining applications and begin building them myself.
+In early 2024, I decided to turn ideas I had been carrying for nearly 20 years into something tangible. I had been experimenting with generative AI since 2022, but the emergence of vibe coding changed what seemed possible. For the first time, I could move beyond imagining the applications I wanted to build and begin bringing those ideas to life myself.
 
 What started as an effort to create a better feed reader gradually became something much more interesting. I began incorporating semantic relationships and vectors, exploring how information could be connected in ways that extended beyond traditional search and retrieval.
 
