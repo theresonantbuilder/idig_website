@@ -327,7 +327,7 @@ I see iDIG as an opportunity to bring together three things that are increasingl
 
 The technology is the starting point. The people are the foundation. The knowledge network is what we build together.
 
-If you're a curious mind who would like to help shape this next chapter, I'd welcome a conversation.
+If you're a curious mind who would like to help shape this next chapter, [I'd welcome a conversation](https://www.i-dig.io/contact/).
 
 And if you represent an organization interested in helping establish a new model for funding independent discovery and shared knowledge, I'd welcome that conversation as well.
 
