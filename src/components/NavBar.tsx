@@ -23,8 +23,8 @@ const CSS = `
 .site-nav .byline span{color:#1d4ed8;font-weight:600}
 .site-nav .byline:hover span{text-decoration:underline}
 @media(max-width:520px){.site-nav .nav-left{flex-direction:column;align-items:flex-start;gap:0}.site-nav .byline{font-size:.75rem;margin-left:15px}}
-.site-nav .hdr-tagline{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;white-space:nowrap;text-align:center;font-size:1rem;font-weight:600;letter-spacing:.01em;color:#5b6676}
-@media(max-width:1099px){.site-nav .hdr-tagline{display:none}}
+.site-nav .hdr-tagline{flex:1;margin:0;padding:0 16px;white-space:nowrap;text-align:center;font-size:1rem;font-weight:600;letter-spacing:.01em;color:#5b6676}
+@media(max-width:759px){.site-nav .hdr-tagline{display:none}}
 .site-nav details.menu{position:relative}
 .site-nav details.menu summary{list-style:none;cursor:pointer;width:40px;height:40px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;border-radius:8px}
 .site-nav details.menu summary::-webkit-details-marker{display:none}
@@ -44,7 +44,7 @@ export default function NavBar() {
           <a className="logo" href="/" aria-label="The Resonant Builders, home"><i className="dot" />The <span>Resonant</span> Builders</a>
           <a className="byline" href={`${ENGINE_ORIGIN}/`}>by <span>i-DIG.io</span></a>
         </div>
-        <p className="hdr-tagline">Essays on Observer Resonance</p>
+        <p className="hdr-tagline">Essays on Resonance</p>
         <details className="menu">
           <summary aria-label="Menu"><span /><span /><span /></summary>
           <nav>
