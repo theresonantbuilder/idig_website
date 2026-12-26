@@ -85,6 +85,34 @@ We might begin with a broad understanding of an issue, then explore its social i
 
 The intention is to make the dimensions navigable rather than simply present them as categories of information. Each movement opens another perspective, relationship, or question worth exploring. The Observer determines where to go deeper and when to step back.
 
+## The Observer and the Paths of Discovery
+
+There is a distinction I keep coming back to when thinking about how we interact with communication technology: the difference between a user and an observer.
+
+A user approaches a tool with an objective. We search, retrieve, compare, summarize, and move on. Most digital experiences are designed around this relationship. We provide an input, the system produces an output, and success is measured by how efficiently we complete the task.
+
+There is nothing inherently wrong with this. But I think we've allowed this transactional relationship to define too much of our interaction with information.
+
+An observer approaches information differently. Rather than simply seeking an answer, an observer engages with what is encountered. They bring their own experiences, assumptions, knowledge, and curiosity into the process. They notice relationships, question what they find, and follow ideas beyond the boundaries of the original inquiry.
+
+Observation is an active process. Two people can encounter the same information and arrive at entirely different understandings because they bring different perspectives to it.
+
+Several thinkers have influenced how I approach this idea, including Alexander Wendt and his work on social theory and consciousness, Jerome Busemeyer and his research into quantum cognition, and Richard Feynman and his sum-over-paths formulation of quantum mechanics.
+
+I'm not suggesting that iDIG is an application of quantum mechanics. The connection is more conceptual.
+
+When we encounter an idea, many possible paths become available. Our experiences, knowledge, circumstances, and the context in which information appears all influence which paths we recognize and ultimately follow.
+
+A conventional search tends to narrow the field around the terms we've already supplied. But what about the connections we haven't considered?
+
+A search about renewable energy might lead to a scientific paper, a historical development, a political movement, a film, or an entirely different field of study. Some connections will be immediately useful. Others may seem unrelated until we spend time exploring them.
+
+The value isn't necessarily in finding the shortest path to an answer. It may be in making more paths visible.
+
+This is the relationship I want to encourage with iDIG. The technology can surface relationships and suggest directions, but the Observer determines which paths are worth following and what meaning to take from them.
+
+Relevance establishes a connection. Resonance is what can happen when we follow it.
+
 ## Exploring Relationships, Not Just Results
 
 The philosophy needs a practical expression. That's where iDIG comes in: a semantic discovery environment built around human curiosity, contextual exploration, and curator-guided inquiry.
@@ -142,34 +170,6 @@ The data doesn't dictate a conclusion or eliminate the need for interpretation. 
 I think of this as Connected Evidence. The objective isn't simply to make more data available. It's to connect relevant evidence to the ideas, claims, and questions surrounding a subject, making it easier to explore what the evidence supports, what it challenges, and what remains uncertain.
 
 This also creates an opportunity to work with the institutions and organizations that maintain valuable information. Their data can become more accessible and meaningful when people encounter it in the context of questions they are already exploring.
-
-## The Observer and the Paths of Discovery
-
-There is a distinction I keep coming back to when thinking about how we interact with communication technology: the difference between a user and an observer.
-
-A user approaches a tool with an objective. We search, retrieve, compare, summarize, and move on. Most digital experiences are designed around this relationship. We provide an input, the system produces an output, and success is measured by how efficiently we complete the task.
-
-There is nothing inherently wrong with this. But I think we've allowed this transactional relationship to define too much of our interaction with information.
-
-An observer approaches information differently. Rather than simply seeking an answer, an observer engages with what is encountered. They bring their own experiences, assumptions, knowledge, and curiosity into the process. They notice relationships, question what they find, and follow ideas beyond the boundaries of the original inquiry.
-
-Observation is an active process. Two people can encounter the same information and arrive at entirely different understandings because they bring different perspectives to it.
-
-Several thinkers have influenced how I approach this idea, including Alexander Wendt and his work on social theory and consciousness, Jerome Busemeyer and his research into quantum cognition, and Richard Feynman and his sum-over-paths formulation of quantum mechanics.
-
-I'm not suggesting that iDIG is an application of quantum mechanics. The connection is more conceptual.
-
-When we encounter an idea, many possible paths become available. Our experiences, knowledge, circumstances, and the context in which information appears all influence which paths we recognize and ultimately follow.
-
-A conventional search tends to narrow the field around the terms we've already supplied. But what about the connections we haven't considered?
-
-A search about renewable energy might lead to a scientific paper, a historical development, a political movement, a film, or an entirely different field of study. Some connections will be immediately useful. Others may seem unrelated until we spend time exploring them.
-
-The value isn't necessarily in finding the shortest path to an answer. It may be in making more paths visible.
-
-This is the relationship I want to encourage with iDIG. The technology can surface relationships and suggest directions, but the Observer determines which paths are worth following and what meaning to take from them.
-
-Relevance establishes a connection. Resonance is what can happen when we follow it.
 
 ## Access Without Identity
 
