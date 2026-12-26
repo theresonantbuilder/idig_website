@@ -133,7 +133,7 @@ As information enters the system, semantic relationships help surface connection
 
 Consider an example.
 
-When Voyager 1 reached a distance of one light-day from Earth, the headline represented an extraordinary milestone. But the story also offered opportunities to explore much further.
+When [Voyager 1](https://www.i-dig.io/exploring/voyager-one-light-day/) reached a distance of one light-day from Earth, the headline represented an extraordinary milestone. But the story also offered opportunities to explore much further.
 
 A Semantic Trail could examine how successive planetary flybys compound a spacecraft's velocity, allowing gravity to carry it toward interstellar space.
 
