@@ -7,11 +7,11 @@ import { getPostBySlug } from '../lib/posts';
 import MediaPlayer from '../components/MediaPlayer';
 
 const TYPE_COLORS: Record<string, string> = {
-  essay: 'bg-blue-900/40 text-blue-300 border-blue-700/50',
-  video: 'bg-red-900/40 text-red-300 border-red-700/50',
-  podcast: 'bg-emerald-900/40 text-emerald-300 border-emerald-700/50',
-  interview: 'bg-purple-900/40 text-purple-300 border-purple-700/50',
-  commentary: 'bg-teal-900/40 text-teal-300 border-teal-700/50',
+  essay: 'bg-blue-50 text-blue-700 border-blue-200',
+  video: 'bg-red-50 text-red-700 border-red-200',
+  podcast: 'bg-emerald-50 text-emerald-700 border-emerald-200',
+  interview: 'bg-purple-50 text-purple-700 border-purple-200',
+  commentary: 'bg-teal-50 text-teal-700 border-teal-200',
 };
 
 function formatDate(dateStr: string) {
@@ -72,7 +72,7 @@ function ArticleShare({ summary }: { summary: string }) {
     <div className="relative">
       <button
         onClick={() => setOpen(o => !o)}
-        className="flex items-center gap-1.5 px-3 py-1.5 text-sm text-slate-400 border border-slate-700 rounded-lg hover:text-white hover:border-slate-500 transition bg-slate-800/50"
+        className="flex items-center gap-1.5 px-3 py-1.5 text-sm text-slate-600 border border-slate-200 rounded-lg hover:text-slate-900 hover:border-slate-400 transition bg-slate-50"
       >
         <ShareIcon />
         Share
@@ -82,17 +82,17 @@ function ArticleShare({ summary }: { summary: string }) {
         <>
           {/* Click-away overlay */}
           <div className="fixed inset-0 z-10" onClick={() => setOpen(false)} />
-          <div className="absolute right-0 top-full mt-2 bg-slate-800 border border-slate-700 rounded-xl shadow-xl overflow-hidden z-20 min-w-[180px]">
+          <div className="absolute right-0 top-full mt-2 bg-slate-50 border border-slate-200 rounded-xl shadow-xl overflow-hidden z-20 min-w-[180px]">
             <button
               onClick={copy}
-              className="w-full text-left px-4 py-2.5 text-sm text-slate-300 hover:bg-slate-700 hover:text-white transition flex items-center gap-2"
+              className="w-full text-left px-4 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition flex items-center gap-2"
             >
               <CopyIcon />
               {copied ? 'Copied!' : 'Copy link'}
             </button>
             <button
               onClick={linkedin}
-              className="w-full text-left px-4 py-2.5 text-sm text-slate-300 hover:bg-slate-700 hover:text-white transition flex items-center gap-2"
+              className="w-full text-left px-4 py-2.5 text-sm text-slate-700 hover:bg-slate-100 hover:text-slate-900 transition flex items-center gap-2"
             >
               <LinkedInIcon />
               Share on LinkedIn
@@ -125,15 +125,15 @@ function SubscribeCallout() {
   }
 
   return (
-    <div className="my-12 bg-amber-900/20 border border-amber-700/40 rounded-xl p-6 md:p-8">
+    <div className="my-12 bg-amber-50 border border-amber-200 rounded-xl p-6 md:p-8">
       <div className="max-w-lg">
-        <p className="text-xs font-bold text-amber-400 uppercase tracking-widest mb-2">The Resonant Builders</p>
-        <h3 className="text-xl font-light text-white mb-2">Stay in the signal.</h3>
-        <p className="text-slate-400 text-sm mb-5">
+        <p className="text-xs font-bold text-amber-700 uppercase tracking-widest mb-2">The Resonant Builders</p>
+        <h3 className="text-xl font-light text-[#16202e] mb-2">Stay in the signal.</h3>
+        <p className="text-slate-600 text-sm mb-5">
           New essays drop every Monday. Subscribe to receive a notification when the next one lands — no noise, just signal.
         </p>
         {status === 'done' ? (
-          <p className="text-amber-400 text-sm font-medium">You're in. We'll signal you when the next essay drops.</p>
+          <p className="text-amber-700 text-sm font-medium">You're in. We'll signal you when the next essay drops.</p>
         ) : (
           <form onSubmit={handleSubmit} className="flex gap-2">
             <input
@@ -142,7 +142,7 @@ function SubscribeCallout() {
               placeholder="your@email.com"
               value={email}
               onChange={e => setEmail(e.target.value)}
-              className="flex-1 bg-slate-800 border border-slate-600 rounded-lg px-4 py-2.5 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-amber-500 transition"
+              className="flex-1 bg-slate-50 border border-slate-300 rounded-lg px-4 py-2.5 text-sm text-slate-800 placeholder-slate-500 focus:outline-none focus:border-amber-500 transition"
             />
             <button
               type="submit"
@@ -168,7 +168,7 @@ export default function Post() {
 
   if (!post) {
     return (
-      <div className="min-h-screen bg-slate-900 flex items-center justify-center">
+      <div className="min-h-screen bg-white flex items-center justify-center">
         <p className="text-slate-500">Post not found.</p>
       </div>
     );
@@ -177,17 +177,17 @@ export default function Post() {
   const html = DOMPurify.sanitize(post.content, { ADD_ATTR: ['target', 'rel'] });
 
   return (
-    <div className="min-h-screen bg-slate-900 font-sans text-slate-300 selection:bg-blue-900">
+    <div className="min-h-screen bg-white font-sans text-[#16202e] selection:bg-blue-100">
 
       <NavBar />
 
       <main className="pt-10 pb-20">
-        <div className="max-w-3xl mx-auto px-6">
+        <div className="max-w-[760px] min-[1180px]:max-w-[1224px] mx-auto px-6">
 
           {/* Back link */}
           <button
             onClick={() => navigate('/')}
-            className="flex items-center text-slate-500 hover:text-amber-400 transition text-sm mb-8"
+            className="flex items-center text-slate-500 hover:text-amber-700 transition text-sm mb-8"
           >
             ← Back to The Resonant Builders
           </button>
@@ -205,22 +205,22 @@ export default function Post() {
               </div>
               <ArticleShare summary={post.summary} />
             </div>
-            <h1 className="text-3xl md:text-4xl font-light text-white leading-tight mb-4">{post.title}</h1>
+            <h1 className="text-3xl md:text-4xl font-light text-[#16202e] leading-tight mb-4">{post.title}</h1>
             {post.summary && post.type !== 'commentary' && !post.hideRecap && (
               <div className="mb-8">
                 <p className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-2">Recap — the questions this essay raises</p>
-                <p className="text-lg text-slate-400 italic">{post.summary}</p>
+                <p className="text-lg text-slate-600 italic">{post.summary}</p>
               </div>
             )}
           </div>
 
           {/* iDIG Movies demo callout */}
           {post.slug === 'the-geometry-of-stories-and-discovery' && (
-            <div className="mb-8 bg-indigo-900/20 border border-indigo-700/40 rounded-xl p-6 md:p-8">
+            <div className="mb-8 bg-indigo-50 border border-indigo-200 rounded-xl p-6 md:p-8">
               <div className="max-w-lg">
-                <p className="text-xs font-bold text-indigo-400 uppercase tracking-widest mb-2">iDIG Movies</p>
-                <h3 className="text-xl font-light text-white mb-2">Experience the live demo.</h3>
-                <p className="text-slate-400 text-sm mb-5">
+                <p className="text-xs font-bold text-indigo-700 uppercase tracking-widest mb-2">iDIG Movies</p>
+                <h3 className="text-xl font-light text-[#16202e] mb-2">Experience the live demo.</h3>
+                <p className="text-slate-600 text-sm mb-5">
                   Explore the discovery space described in this essay. Choose your trails, rotate the dimensions, and see what resonates.
                 </p>
                 <a
@@ -244,14 +244,14 @@ export default function Post() {
 
           {/* Rendered markdown */}
           <article
-            className="prose prose-invert prose-slate prose-lg max-w-none mb-12
-              prose-headings:text-white prose-headings:font-light
-              prose-p:text-slate-400 prose-p:leading-relaxed
-              prose-strong:text-slate-200
-              prose-a:text-blue-400 prose-a:no-underline hover:prose-a:underline
-              prose-li:text-slate-400
-              prose-hr:border-slate-700
-              prose-blockquote:border-l-blue-500 prose-blockquote:text-slate-400"
+            className="prose prose-slate prose-lg max-w-none mb-12
+              prose-headings:text-[#16202e] prose-headings:font-light
+              prose-p:text-[#16202e] prose-p:leading-relaxed
+              prose-strong:text-[#16202e]
+              prose-a:text-[#1d4ed8] prose-a:no-underline hover:prose-a:underline
+              prose-li:text-[#16202e]
+              prose-hr:border-slate-200
+              prose-blockquote:border-l-[#b8912f] prose-blockquote:text-slate-600"
             dangerouslySetInnerHTML={{ __html: html }}
           />
 
@@ -262,13 +262,13 @@ export default function Post() {
           {post.tags && post.tags.length > 0 && (
             <div className="flex flex-wrap gap-2 mb-10">
               {post.tags.map(tag => (
-                <span key={tag} className="text-xs text-slate-500 bg-slate-800 border border-slate-700 px-3 py-1 rounded-full">#{tag}</span>
+                <span key={tag} className="text-xs text-slate-500 bg-slate-50 border border-slate-200 px-3 py-1 rounded-full">#{tag}</span>
               ))}
             </div>
           )}
 
           {/* Bottom share bar */}
-          <div className="border-t border-slate-700 pt-8 flex items-center gap-3">
+          <div className="border-t border-slate-200 pt-8 flex items-center gap-3">
             <span className="text-sm text-slate-500 mr-1">Share this {post.type}:</span>
             <ArticleShare summary={post.summary} />
           </div>

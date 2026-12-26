@@ -44,7 +44,7 @@ function formatTime(s: number) {
   return `${m}:${sec.toString().padStart(2, '0')}`;
 }
 
-export default function MediaPlayer({ audioUrl, audioLabel, discussionUrl, discussionLabel, videoUrl, videoLabel, light = false }: Props) {
+export default function MediaPlayer({ audioUrl, audioLabel, discussionUrl, discussionLabel, videoUrl, videoLabel, light = true }: Props) {
   const availableTracks: Track[] = [
     ...(audioUrl      ? (['essay']      as Track[]) : []),
     ...(discussionUrl ? (['discussion'] as Track[]) : []),

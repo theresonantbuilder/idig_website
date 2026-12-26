@@ -87,35 +87,25 @@ export default function TheResonantBuilders() {
 
       <main>
 
-        {/* ══ HERO — dark ═══════════════════════════════════════════════════ */}
-        <section className="relative overflow-hidden text-center" style={{
-          background: 'linear-gradient(150deg, #080F1E 0%, #0F1E3C 55%, #131040 100%)',
-          padding: '3.5rem 2rem 5rem',
+        {/* ══ HERO — white, like the rest of iDIG ══════════════════════════ */}
+        <section className="relative text-center bg-white border-b" style={{
+          borderColor: '#dcd7cc',
+          padding: '3.5rem 2rem 3.5rem',
         }}>
-          <div className="absolute inset-0 pointer-events-none" style={{
-            backgroundImage: 'radial-gradient(rgba(129,140,248,0.07) 1px, transparent 1px)',
-            backgroundSize: '36px 36px',
-          }} />
-          <div className="absolute pointer-events-none" style={{
-            top: '50%', left: '50%', transform: 'translate(-50%,-50%)',
-            width: '700px', height: '350px',
-            background: 'radial-gradient(ellipse, rgba(217,119,6,0.1) 0%, transparent 70%)',
-          }} />
-
           <div className="relative">
             <div className="inline-flex items-center gap-2 border rounded-full px-5 py-1.5 mb-6"
               style={{ borderColor: 'rgba(217,119,6,0.4)', background: 'rgba(217,119,6,0.08)' }}>
-              <span className="w-1.5 h-1.5 rounded-full bg-amber-400" style={{ boxShadow: '0 0 8px #F59E0B' }} />
-              <span className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-amber-400">
+              <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
+              <span className="text-[0.7rem] font-bold tracking-[0.18em] uppercase text-amber-700">
                 The Resonant Builders
               </span>
             </div>
 
-            <h1 className="font-extrabold text-white mb-4 leading-tight tracking-tight"
+            <h1 className="font-extrabold text-[#16202e] mb-4 leading-tight tracking-tight"
               style={{ fontSize: 'clamp(2rem,5vw,3.2rem)', letterSpacing: '-0.03em' }}>
               Essays, Conversations &amp; Ideas
             </h1>
-            <p className="text-slate-400 max-w-xl mx-auto leading-relaxed"
+            <p className="text-slate-600 max-w-xl mx-auto leading-relaxed"
               style={{ fontSize: 'clamp(1rem,2vw,1.15rem)' }}>
               Exploring how quantum-informed signal models can reshape the way we communicate —
               commercially, socially, and culturally.
@@ -125,7 +115,7 @@ export default function TheResonantBuilders() {
 
         {/* ══ FILTERS + GRID — white ════════════════════════════════════════ */}
         <section className="bg-white py-12 px-6">
-          <div className="max-w-6xl mx-auto">
+          <div className="max-w-[760px] min-[1180px]:max-w-[1224px] mx-auto">
 
             {/* Filter row */}
             <div className="mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">

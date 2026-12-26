@@ -52,7 +52,7 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
   };
 
   return (
-    <div className="bg-slate-800 rounded-xl p-5 flex items-center gap-5 border border-slate-700">
+    <div className="bg-slate-50 rounded-xl p-5 flex items-center gap-5 border border-slate-200">
       <audio
         ref={audioRef}
         src={src}
@@ -78,7 +78,7 @@ export default function AudioPlayer({ src }: AudioPlayerProps) {
           max={100}
           value={progress}
           onChange={handleScrub}
-          className="w-full h-1.5 rounded-full appearance-none bg-slate-600 accent-blue-500 cursor-pointer mb-2"
+          className="w-full h-1.5 rounded-full appearance-none bg-slate-300 accent-blue-500 cursor-pointer mb-2"
         />
         <div className="flex justify-between text-xs text-slate-500">
           <span>{fmt(current)}</span>
