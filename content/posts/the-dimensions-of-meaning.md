@@ -7,32 +7,27 @@ tags: ["iDIG", "resonance", "intention", "discovery", "agency", "privacy", "buil
 draft: false
 ---
 
-*From Attention to Intention. From Relevance to Resonance.*
+*A new architecture for discovery*
 
-## Author's Note
+The next evolution of the web will not be defined by what captures our attention, but by how we navigate the dimensions of what we seek to understand.
 
-As I prepared for the public launch of i-DIG.io, I made a decision to change the initial scope of the experiment. While the underlying infrastructure is coming together, I've concluded that the quality of AI inference isn't yet strong enough to consistently deliver the kind of contextual discovery I envision. Rather than release an experience that doesn't meet that standard, I've decided to open iDIG to the public in a read-only capacity while I continue developing the inference engine.
+<div style="border:1px solid #6b7280;border-radius:8px;padding:6px 20px;margin:1.5rem 0">
 
-For this initial phase, I'll remain the sole curator, personally reviewing and refining the DIGs before they become publicly available. My intention is to build a growing, interconnected library of subjects and trails that people can explore, follow, and use to discover relationships between ideas. I suspect this is a valuable foundation to establish before opening the platform to public contributions.
+**iDIG is currently in live beta at i-DIG.io**
 
-Over the next few months, I'll continue working with different models and approaches to improve the quality of enrichment and inference. The longer-term objective remains to allow observers and curators to explore their own subjects, create DIGs, and contribute to the growing knowledge network.
+The majority of the features and concepts described in this essay are already active and available to explore. Others represent the next stages of development and the broader vision for a more connected, human-centered approach to discovery.
 
-I'm also beginning to experiment with another aspect of the iDIG model: whether relevant affiliate resources can help support the infrastructure without compromising the independence of discovery. This is an experiment, not a settled business model, and I'll have more to learn about how commercial relationships can coexist with the principles behind iDIG.
-
-For now, enjoy exploring the curated DIGs and tuning the feeds I've established. This is an evolving experiment, and an opportunity to help establish the foundation for something much larger.
-
-~ J. Paul Duplantis  
-Founder, i-DIG.io
+</div>
 
 ## The Beginning of the Experiment
 
-In early 2024, I decided to start building something. I had been experimenting with generative AI as a coding tool since 2022, but the emergence of vibe coding opened an entirely different possibility. I could move beyond imagining applications and begin building them myself.
+In early 2024, I decided to start building something. I had been experimenting with generative AI since 2022, but the emergence of vibe coding opened an entirely different possibility. I could move beyond imagining applications and begin building them myself.
 
-What started as an effort to create a better feed reader gradually became something much more interesting. I began incorporating semantic relationships and vectors and exploring how information could be connected in ways that extended beyond traditional search and retrieval.
+What started as an effort to create a better feed reader gradually became something much more interesting. I began incorporating semantic relationships and vectors, exploring how information could be connected in ways that extended beyond traditional search and retrieval.
 
 The more I experimented, the more I found myself asking a different question: What if technology could help us discover not just more information, but more meaning?
 
-That question became iDIG.
+That question became iDIG, which stands for Deep Inquiry Generator.
 
 I didn't set out to build another search engine or another platform competing for our attention. I wanted to explore a different relationship with information, one where human intention guides discovery rather than algorithms deciding what deserves our attention.
 
@@ -48,44 +43,50 @@ That model is already changing. Generative AI is moving us beyond traditional ke
 
 But while AI is transforming how we search, an important question remains: Are we fundamentally changing how we discover?
 
-Even the most sophisticated AI systems depend on the context of our inquiry. They interpret our questions, identify patterns, recognize similarities, and generate connections based on the information and relationships available to them. They can make finding relevant information remarkably more intelligent, but relevance alone doesn’t necessarily lead to meaningful discovery.
+Even the most sophisticated AI systems depend on the context of our inquiry. They interpret our questions, identify patterns, recognize similarities, and generate connections based on the information and relationships available to them. They can make finding relevant information remarkably more intelligent, but relevance alone doesn't necessarily lead to meaningful discovery.
 
 An answer might resolve a question without challenging an assumption. An exploration might deepen an existing interest without introducing an entirely different perspective. We can become remarkably efficient at finding what relates to what we already know, without necessarily expanding the boundaries of what we consider.
 
-This is where I believe we need to think differently.
+This is where I believe we should begin to think differently.
 
 Resonance is different from relevance.
 
 It occurs when a discovery connects with our experience, expands our understanding, or reveals a relationship we might not have found on our own. Sometimes it confirms what we believe. Sometimes it challenges us. And occasionally, it takes us somewhere entirely unexpected.
 
-The opportunity isn’t simply to make AI better at finding related information. It’s to create new ways of organizing and navigating the relationships between ideas, people, experiences, and possibilities.
+The opportunity isn't simply to make AI better at finding related information. It's to create new ways of organizing and navigating the relationships between ideas, people, experiences, and possibilities.
 
 This is part of the thinking behind iDIG.
 
-Rather than treating a search as an isolated question followed by a collection of relevant answers, I have been exploring how semantic vectors can establish relationships between subjects and how those relationships can become pathways for further discovery.
+Rather than treating a search as an isolated question followed by a collection of relevant answers, I've been exploring how semantic vectors can establish relationships between subjects and how those relationships can become pathways for further discovery.
 
-In iDIG, these relationships become trails. Appearing beneath the main summary thread of a DIG, trails introduce related subjects and perspectives that extend the original inquiry. They aren't simply extensions of the subject or summaries of the same information. They are pathways into connected ideas, offering opportunities to explore relationships that might otherwise go unnoticed. A trail might take us into a different discipline, introduce a social or historical perspective, connect an idea to lived experience, or lead us toward something entirely unexpected.
+In iDIG, these relationships become Trails. Appearing beneath the main summary thread of a DIG, Trails introduce related subjects and perspectives that extend the original inquiry. They aren't simply extensions of the subject or summaries of the same information. They are pathways into connected ideas, offering opportunities to explore relationships that might otherwise go unnoticed.
 
-The vectors help establish the relationships. The trails organize those relationships into navigable explorations, rooted in four dimensions:
+The vectors help establish these relationships. The Trails organize them into navigable explorations, rooted in four dimensions:
 
 - **Social:** Relationships between people, communities, cultures, institutions, and society.
 - **Semantic:** Relationships between ideas, concepts, subjects, and bodies of knowledge.
 - **Experiential:** Connections to lived experience, practical application, and different ways of seeing the world.
 - **Wonder:** An invitation to explore the unknown, contemplate deeper questions, and encounter ideas that may not have immediate explanations or practical applications.
 
-These aren’t rigid categories or filters that confine discovery. They are different lenses through which we can explore information and recognize relationships. Not every subject calls for all four. Wonder, in particular, emerges when the nature of a subject invites it. It isn’t something to manufacture or impose on a discovery.
+These aren't rigid categories or filters that confine discovery. They are different lenses through which we can explore information and recognize relationships. Not every subject calls for all four. Wonder, in particular, emerges when the nature of a subject invites it. It isn't something to manufacture or impose on a discovery.
 
 The Greeks called this thaumazein, often translated as wonder or astonishment. Both Plato and Aristotle identified it as the beginning of philosophy. There is something significant in that observation. Before we seek explanations, we must first recognize that there is something worth questioning.
 
-The other three dimensions help us navigate relationships, meaning, and context. Wonder reminds us that discovery doesn’t always have to lead to resolution.
+The other three dimensions help us navigate relationships, meaning, and context. Wonder reminds us that discovery doesn't always have to lead to resolution.
 
-There are questions that evidence can inform but never entirely close. Sometimes the value of a discovery lies not in what it explains, but in what it causes us to contemplate. The unknown isn’t necessarily a gap in our knowledge waiting to be filled. It can be an invitation to think differently, ask better questions, and explore possibilities we hadn’t previously considered.
+There are questions that evidence can inform but never entirely close. Sometimes the value of a discovery lies not in what it explains, but in what it causes us to contemplate. The unknown isn't necessarily a gap in our knowledge waiting to be filled. It can be an invitation to think differently, ask better questions, and explore possibilities we hadn't previously considered.
 
 I suspect the unknown plays a much larger role in meaning than our information systems currently acknowledge.
 
+These dimensions also introduce a different way of navigating discovery, which I think of as Zoom Scrolling. Rather than moving through information in a linear sequence, the Observer can move between different levels of context as curiosity develops.
+
+We might begin with a broad understanding of an issue, then explore its social implications, examine the semantic relationships connecting it to other ideas, or consider its experiential meaning. We can also pull back to see how those connections relate to the larger subject or move toward questions that invite wonder.
+
+The intention is to make the dimensions navigable rather than simply present them as categories of information. Each movement opens another perspective, relationship, or question worth exploring. The Observer determines where to go deeper and when to step back.
+
 ## Exploring Relationships, Not Just Results
 
-The philosophy needs a practical expression. That's where iDIG comes in.
+The philosophy needs a practical expression. That's where iDIG comes in: a semantic discovery environment built around human curiosity, contextual exploration, and curator-guided inquiry.
 
 At its foundation, iDIG uses semantic vectors to identify relationships that extend beyond the literal words in a search query or the subject of an article. These vectors provide mathematical representations of information in a multidimensional space, allowing us to identify similarities that traditional keyword matching might overlook.
 
@@ -93,27 +94,53 @@ But vectors don't understand meaning. They identify mathematical relationships. 
 
 iDIG starts with organized information and feeds that can be tuned around subjects and interests. Rather than treating information as a chronological stream of headlines, it becomes material for exploration.
 
-It is important to know that iDIG never scrapes an article for inference. It only takes the subject from the headline or the query, searches the web for context from this subject, then generates a breakdown with AI of the subject and related trails in the resulting page. If an article is used for the subject, a link to the source is displayed prominently in the page and sources found around the subject are used liberally in a DIG page. iDIG is for context to drive curiosity. It will never be a replacement for creativity found from the human spirit.
+It's important to understand how iDIG handles source material. By default, it doesn't scrape articles. It takes the subject from a headline or query, searches for additional context, and uses AI to develop a breakdown of the subject and related Trails. When an article provides the original subject, its source is prominently linked, and additional sources discovered through the inquiry are included throughout the DIG.
 
-As information enters the system, semantic relationships help surface connections to broader subjects and lines of inquiry through the Social, Semantic, Experiential, and Wonder dimensions. The same approach applies when someone searches for a word, phrase, or subject. Instead of simply returning results, iDIG creates an enriched experience with additional context and pathways for exploration.
+There will be one deliberate exception, which I plan to add as a pass that curators can run on a Curated DIG. When the subject is itself a primary document, such as a speech, a founding text, or a ruling, the curator will be able to have iDIG read the full text directly, because a search snippet can't stand in for the document. In those cases the DIG will link to the text it was read from, so anyone can check it against the original.
+
+iDIG is intended to provide context that drives curiosity, not replace the creativity and original thinking of the people who create and publish information.
+
+As information enters the system, semantic relationships help surface connections through the four dimensions. When a subject becomes a DIG, the result is an enriched exploration with additional context and pathways.
 
 Consider an example.
 
 When Voyager 1 reached a distance of one light-day from Earth, the headline represented an extraordinary milestone. But the story also offered opportunities to explore much further.
 
-A Semantic trail could examine how successive planetary flybys compound a spacecraft's velocity, allowing gravity to carry it toward interstellar space.
+A Semantic Trail could examine how successive planetary flybys compound a spacecraft's velocity, allowing gravity to carry it toward interstellar space.
 
-An Experiential trail could explore what it takes to maintain communication with a spacecraft launched in the 1970s, operating across a 24-hour signal delay with much of its original technology no longer functioning.
+An Experiential Trail could explore what it takes to maintain communication with a spacecraft launched in the 1970s, operating across a 24-hour signal delay with much of its original technology no longer functioning.
 
-A Social trail might explore the generations of scientists, engineers, and institutions whose collective work made the mission possible.
+A Social Trail might explore the generations of scientists, engineers, and institutions whose collective work made the mission possible.
 
-And a Wonder trail might take us into the deeper questions of humanity's relationship with the cosmos, the meaning of exploration, and what it means to send something of ourselves into a universe we may never fully understand.
+And a Wonder Trail might take us into deeper questions about humanity's relationship with the cosmos, the meaning of exploration, and what it means to send something of ourselves into a universe we may never fully understand.
 
 None of these connections needs to be contained in the original headline. The story is simply an entry point.
 
-The original source remains accessible. The trails offer additional context and directions to explore rather than replacing the source with generated text and declaring the experience complete.
+The original source remains accessible. The Trails offer additional context and directions to explore rather than replacing the source with generated text and declaring the experience complete.
 
 I think of this as moving from information retrieval toward contextual discovery. The objective isn't to have AI decide what matters. It's to create more opportunities for people to discover meaning.
+
+## Connected Evidence: Bringing Data Into Discovery
+
+There is another capability I'm beginning to introduce into iDIG: connecting an inquiry directly to data maintained by authoritative sources.
+
+Much of what we explore involves claims about the world around us. Some can be examined through published research, historical records, and reporting. Others involve conditions that change over time and require us to look beyond the narratives describing them.
+
+I've begun building integrations that allow a DIG to incorporate data from government agencies and public data services directly into its exploration. Rather than relying exclusively on articles and commentary, iDIG can bring underlying measurements into the context of an inquiry.
+
+An early example is an exploration of the U.S. labor market:
+
+[What does the U.S. labor market look like right now? | i-DIG.io](https://www.i-dig.io/exploring/what-does-the-us-labor-market-look-like-right-now/)
+
+By connecting government employment data to the subject, a DIG can place current labor indicators alongside the broader discussion, giving Observers an opportunity to examine economic claims against information collected by the institutions responsible for measuring those conditions.
+
+I think this introduces an important distinction. Generative AI can interpret information, identify relationships, and help us formulate questions. But connecting that exploration to independently maintained data gives people another way to examine what is being said.
+
+The data doesn't dictate a conclusion or eliminate the need for interpretation. It provides another layer of evidence that people can inspect, question, and place in context.
+
+I think of this as Connected Evidence. The objective isn't simply to make more data available. It's to connect relevant evidence to the ideas, claims, and questions surrounding a subject, making it easier to explore what the evidence supports, what it challenges, and what remains uncertain.
+
+This also creates an opportunity to work with the institutions and organizations that maintain valuable information. Their data can become more accessible and meaningful when people encounter it in the context of questions they are already exploring.
 
 ## The Observer and the Paths of Discovery
 
@@ -139,7 +166,7 @@ A search about renewable energy might lead to a scientific paper, a historical d
 
 The value isn't necessarily in finding the shortest path to an answer. It may be in making more paths visible.
 
-This is the relationship I want to encourage with iDIG. The technology can surface relationships and suggest directions, but the observer determines which paths are worth following and what meaning to take from them.
+This is the relationship I want to encourage with iDIG. The technology can surface relationships and suggest directions, but the Observer determines which paths are worth following and what meaning to take from them.
 
 Relevance establishes a connection. Resonance is what can happen when we follow it.
 
@@ -153,97 +180,121 @@ We've gradually accepted an unusual exchange: convenience in return for personal
 
 I wanted to see whether I could build something different.
 
-iDIG operates without conventional user accounts or sign-ups. Instead, access is handled through an Observer Key, an anonymous numerical identifier that carries the permissions associated with access.
+iDIG doesn't employ passive pop-ups, track Observer behavior, or interrupt the experience with prompts designed to capture attention or encourage engagement. There are no conventional user accounts or email sign-ups. Instead, access is handled through a unique, anonymous Observer Key, which provides access to saved discoveries, notes, and Briefings across devices and browsers.
 
-Saved DIGs and filters are associated with that key rather than a particular device, allowing the same collection to be accessed across browsers and devices. Individual AI API keys remain on the user's device.
+What an Observer saves is encrypted before being stored in the iDIG database. Someone with access to the database alone cannot read that information. However, the server currently holds the key that unlocks it, so this isn't yet end-to-end encryption. My longer-term objective is to move toward an architecture in which the encryption key remains with the Observer, making information stored by iDIG inaccessible even to the people operating the system.
 
-I've taken this principle a step further. What you save is encrypted before it reaches the database, so what sits there is unreadable to anyone who might get into it. Today the server holds the key that unlocks it, which means this isn't yet end-to-end encryption. That is where I intend to take it: a design where the key stays with you and what I store is something I couldn't read if I tried.
+Observers also retain control over their saved information and can delete everything they have stored through the Access page.
 
-There are trade-offs. There is no email-based recovery. If you lose your Observer Key, the way back is a recovery question you set up yourself: you choose a name, write your own question, and give an answer only you would know. Hosting providers maintain standard server logs, and searches pass through the AI and search services that perform the research.
+There is a practical consideration with an identity-independent system: what happens when someone loses their key? I wanted to avoid creating a system where protecting personal identity comes at the expense of losing access to everything someone has saved.
 
-The promise isn't that information never passes through another service. It's that iDIG doesn't need to know who someone is to provide access, and it isn't designed to build a behavioral profile around that person.
+iDIG includes an optional recovery mechanism that allows an Observer to retrieve their Observer Key using a chosen name and the answer to a question of their own. No email address or conventional account is required. The intention is to preserve continuity of access without reintroducing the identity requirements the system was designed to avoid. Without a recovery secret, a lost key means a lost history.
+
+There is another important distinction involving artificial intelligence. Observers can bring their own AI models to explore curated content more deeply, but their API keys and conversations remain outside iDIG. Briefings provide a way to take contextual prompts built from current information and curated discoveries into an AI assistant of their choice, then bring the resulting answers back to save alongside their exploration. The conversations themselves remain with the assistant they choose.
+
+The promise isn't that information never passes through another service. It's that iDIG doesn't need to know who someone is to provide access, doesn't rely on conventional personal accounts, and isn't designed to build behavioral profiles around individual curiosity.
 
 I would rather build something with as little personal information to protect as possible than collect it and promise to protect it.
 
-This is more than a privacy decision. It's a question of architecture. If the purpose of technology is to increase individual agency, why should participation require surrendering identity?
+This is more than a privacy policy. It's a question of architecture. If the purpose of technology is to increase individual agency, why should participation require surrendering identity?
 
-## The Emergence of a Curated Web
+## The Emergence of a Resonant Web
 
-The current iDIG build is only one expression of a much larger possibility.
+At the center of a resonant web is a relationship between three participants: the Observer, the Curator, and AI.
 
-Capable open-weight models, local AI environments, and increasingly accessible research agents are changing the economics of intelligence. Individuals and small communities can begin creating specialized environments for exploring subjects that matter to them.
+The Observer brings curiosity, experience, and the intention to explore. The Curator brings a deeper commitment to a subject, establishing a framework for inquiry and creating pathways through which others can discover it. AI provides the capacity to investigate relationships across enormous bodies of information, identify patterns, introduce counterpoints, and explore dimensions of meaning that might otherwise remain inaccessible.
 
-The web remains an essential source of information, but interpretation, enrichment, and organization can increasingly happen in environments controlled by the people doing the exploring.
+Each contributes something the others cannot independently provide.
 
-I see an opportunity for independent tools and research environments to exchange discoveries, contextual relationships, and new pathways of inquiry.
+The Observer isn't simply consuming information selected by someone else. They are building a personal lens through which information becomes meaningful. They can follow discoveries, introduce questions, connect ideas, preserve insights, and develop new directions of inquiry.
 
-This brings me to an idea I've been thinking about for some time: the emergence of a resonant web through human curation rather than algorithmic curation.
+The Curator isn't simply collecting articles or publishing summaries. The Curator establishes an intention for exploration, determining which relationships are worth investigating and what questions deserve attention.
 
-The original promise of the web was remarkably democratic. Anyone could publish, connect, and contribute to a growing body of shared knowledge. Blogs, message boards, independent websites, and online communities created an environment where discovery often happened through people rather than centralized recommendation systems.
+AI becomes the instrument through which these intentions can be explored at a scale and across dimensions that human engagement alone cannot easily achieve.
 
-Wikipedia offers a remarkable example of what human curation can accomplish. Built through the contributions of a distributed community, it demonstrates that people can collectively organize, document, and maintain an enormous body of shared knowledge. It represents an important achievement in the evolution of the web.
+This relationship is particularly important because information rarely exists in isolation. Understanding developments in robotics, for example, might require examining engineering, manufacturing, economics, labor history, material science, and social behavior. These disciplines contain relationships that aren't always apparent through conventional search or individual research.
 
-But there is a distinction worth making. Wikipedia helps us understand what is known about a subject. iDIG explores the relationships between subjects and creates pathways for discovering what else might be worth knowing. These are complementary ideas, not competing ones.
+This is where semantic vectors become important.
 
-Perhaps this distinction points toward another evolution of the web. One that moves beyond simply organizing and retrieving knowledge toward creating new opportunities for exploration.
+Vectors provide a guide for AI to navigate relationships between concepts, subjects, sources, and contextual dimensions. They allow intelligence systems to explore beyond literal keywords and recognize conceptual relationships and connections that deserve further investigation.
 
-Much of the original promise of the web has been reshaped by the economics of platforms. We moved from a web of interconnected destinations toward centralized experiences where visibility increasingly depends on algorithms optimized for engagement.
+But the vectors aren't the intention. They are the guide.
 
-I wonder whether the next evolution of the web could move in the opposite direction.
+The intention comes from people.
 
-Imagine a network of independent curators, each establishing a mission of inquiry around subjects that resonate with them. Using specialized AI models and research agents, these curators could conduct ongoing investigations, gather information, identify relationships, challenge assumptions, and surface new questions.
+Humans become the conductors, establishing the lens through which AI explores information. The Observer and Curator shape that lens through their questions, interests, and experiences. AI follows the pathways they establish while helping reveal relationships and possibilities they might never have considered.
 
-A curator interested in robotics, for example, might establish an ongoing inquiry connecting engineering research, manufacturing developments, economic implications, social science, and the history of automation. Another person exploring a related subject might discover that inquiry, contribute a different perspective, introduce a new source, or establish an entirely different path.
+The result is something different from traditional search or an AI assistant answering isolated questions. It is an evolving process of inquiry in which human intention directs machine exploration, and machine exploration expands the possibilities of human understanding.
 
-Over time, individual efforts could create a network of shared discoveries.
+I see an opportunity for independent builders to create new kinds of discovery environments focused on scientific research, education, history, technology, public policy, and countless other subjects. Each could establish its own methodology, semantic architecture, and community of participants. They could exchange discoveries, contextual relationships, and pathways of inquiry without requiring everyone to use the same tools, models, or information sources.
 
-The curator provides the intention. The intelligence infrastructure amplifies the exploration. The community contributes its collective understanding.
+The opportunity isn't simply to make information more accessible. It is to make participation in the creation of knowledge more accessible.
 
-An important part of making this vision accessible is giving people control over the intelligence they bring to the exploration. This is the thinking behind iDIG's Bring Your Own Model (BYOM) approach. Still in its early stages of development, the idea is to allow observers and curators to connect their own AI models and use them to enrich discovery, explore relationships, and create resonance. Rather than requiring another subscription, people could pay for the intelligence they use, as they use it, through their own model providers. Over time, I also envision sponsorship opportunities helping offset these costs, making deeper exploration more accessible without compromising the independence of the inquiry. This model will evolve as the technology, economics, and community develop.
+This also changes the relationship between creation and consumption. An Observer can become a contributor. A Curator can become an Observer of another inquiry. A discovery can inspire a new question, creating another pathway for exploration. Over time, individual efforts could form a network of interconnected discoveries, continuously shaped by the people participating in them.
 
-The authors and original sources remain essential to this process. iDIG isn't intended to replace Wikipedia, independent publishers, researchers, or their perspectives. It provides a contextual layer through which people can explore relationships, encounter different perspectives, and discover sources they might not otherwise find.
+This is already beginning to take shape in iDIG through its Bring Your Own Model approach and Briefings, which allow Observers and Curators to bring their preferred intelligence into an environment built around their own inquiries. But the underlying philosophy extends well beyond iDIG.
 
-Wikipedia helps build the library of human knowledge. iDIG helps people explore the connections within and beyond it. iDIG is the journey, not the destination.
+There is, however, an important responsibility that comes with giving people greater influence over how information is organized and interpreted.
 
-This raises an important question: How do we keep a curated environment from simply reflecting the biases of its curator?
+If discovery environments are shaped by the intentions and perspectives of their Curators, how do we prevent them from reinforcing existing beliefs or manipulating understanding?
 
-I often think about William Randolph Hearst's newspapers and the role of sensationalized reporting in shaping sentiment around the Spanish-American War. If a coordinated group of people working on behalf of a publication owner could influence how an audience understood events, could AI make that kind of influence more powerful? Absolutely.
+History offers plenty of reasons to ask this question. William Randolph Hearst's newspapers and the role of sensationalized reporting in shaping public sentiment around the Spanish-American War remain reminders of how the presentation of information can influence understanding. AI introduces an entirely new dimension to that possibility.
 
-That's one reason I'm particularly interested in how curators are selected and how discovery environments are constructed.
+Semantic relationships alone cannot guarantee intellectual integrity. The responsibility remains with the people building and participating in these environments. Curators must be transparent about their intentions, distinguish evidence from interpretation, and make room for meaningful counterpoints.
 
-Semantic relationships can help surface opposing arguments, alternative explanations, and points of counterpoint. But no technology can guarantee intellectual balance simply by identifying relationships. The quality and independence of the inquiry still depend on the people guiding it and the standards they uphold.
+I believe we need to move away from point of view and toward dimensions of view. Rather than asking people to accept a single interpretation, we should create opportunities to examine subjects from multiple directions, encounter competing explanations, and reach their own conclusions.
 
-I wholeheartedly believe we should move away from point of view and toward dimensions of view. Rather than asking people to accept a single interpretation, we should give them more ways to examine a subject, understand its competing perspectives, and reach their own conclusions.
+There is another dimension to this possibility beyond the human-facing experience.
 
-I believe this gives us a better chance of building communication environments that expand understanding rather than narrow it.
+As AI agents increasingly undertake work on behalf of individuals and organizations, the need for purposeful discovery infrastructure will become even more important. I envision an Agentic Discovery Infrastructure that provides agents with structured methodologies, semantic relationships, and contextual pathways for pursuing human-defined objectives.
 
-There is another layer to this vision. Beyond the human-facing experience, I see an opportunity for an Agentic Discovery Infrastructure that could guide the growing workforce of AI agents operating on behalf of people and organizations.
+An individual or organization establishes the intention, defines authority boundaries, and provides the necessary resources. Agents then use that infrastructure to investigate, evaluate, and connect information in pursuit of those objectives.
 
-Rather than simply giving agents access to information and asking them to figure out what to do with it, iDIG could provide the structure, context, and methodologies for discovering, evaluating, and connecting information in pursuit of human-defined objectives. An organization or person establishes the intent, defines the boundaries, and allocates the resources. Agents then use that infrastructure to pursue the work within the authority they've been given.
+The human remains the conductor. The infrastructure provides the pathways. The agents carry out the exploration within the authority they have been given.
 
-The objective isn't to build another autonomous agent. It's to give the emerging agentic workforce a foundation for more purposeful, informed, and accountable discovery. This is a direction I intend to explore, not something iDIG has built today.
+### Resonant Structured Data (RSD)
+
+A key part of that infrastructure is Resonant Structured Data (RSD): a framework for organizing information, relationships, context, and pathways in ways that AI models can interpret and use. Rather than treating information as isolated chunks of text, RSD is intended to provide a structured guide to meaning, helping models understand how subjects connect, where evidence originates, which of the four dimensions (Social, Semantic, Experiential, and Wonder) apply, and what paths might lead to deeper exploration.
+
+Think of RSD as a set of navigational guides for intelligence. The models provide the capacity to analyze, synthesize, and explore at scale; RSD provides structure and context to guide that work. It is intended to help make discovery more consistent, transparent, and transferable across different models and specialized environments. The goal isn't to constrain what a model can discover, but to give it a richer foundation from which to explore.
+
+Over time, I see RSD becoming an important part of an open architecture for agentic discovery: a way for human intention, structured knowledge, and AI capabilities to work together. It is infrastructure that independent builders could adopt and extend, allowing different discovery environments and agents to share meaningful context without having to share the same underlying technology.
+
+I intend RSD to stay open: published for anyone to use, adopt, and extend. The Semantic Engine and the applications built on it are a separate matter, and they are where licensing comes in.
+
+This is a direction I intend to explore, not something iDIG has built today.
+
+Ultimately, I believe the next evolution of the web could be less about competing for attention and more about creating opportunities for participation in discovery.
+
+The web gave us the ability to publish and connect information at an extraordinary scale. AI gives us an opportunity to explore the relationships within that information in ways that were previously difficult to achieve.
+
+But the most important evolution may be in the role we give people: not simply as audiences receiving information, but as active participants in shaping the questions, pathways, and perspectives through which intelligence is explored.
+
+The future of discovery may depend less on the answers intelligence can provide and more on the questions people choose to pursue together.
 
 ## The Economics of Intention
 
-There is a difficult question behind all of this: How do we make this sustainable without compromising its purpose?
+But an idea like this raises another question. If we want a web built around shared discovery and human contribution, how do we create an economic foundation that sustains it without compromising its purpose?
 
 The existing web economy is largely built around attention. Platforms monetize engagement, personal data, and advertising, creating incentives to keep people consuming rather than discovering. A different kind of web requires a different economic foundation.
 
-iDIG is exploring an alternative through sponsorship, shared contribution, and economic participation. Rather than making the attention of observers the primary commodity, the objective is to direct resources toward the people and infrastructure that make meaningful discovery possible.
+iDIG is exploring an alternative through sponsorship, shared contribution, and economic participation. Rather than making the attention of Observers the primary commodity, the objective is to direct resources toward the people and infrastructure that make meaningful discovery possible.
 
-Curators contribute their expertise, perspective, and intention, bringing their own AI models to research and enrich the DIGs they share with the public. Observers can explore these shared resources freely and, when they want to pursue their own inquiries or create new DIGs, bring their own models as well. This distributes the computational expense among those doing the work rather than making iDIG responsible for subsidizing AI usage.
+Curators contribute their expertise, perspective, and intention, bringing their own AI models to research and enrich the DIGs they share. Observers can explore published discoveries, tune their feeds, follow Trails, and use their own AI models to take their exploration further. This distributes computational expenses among those choosing to bring additional intelligence to their experience rather than making iDIG responsible for subsidizing AI usage.
 
-I'm also interested in exploring another possibility: whether commercial resources can become part of the discovery experience without determining its direction.
+I'm also interested in exploring whether commercial resources can become part of the discovery experience without determining its direction.
 
-For example, a DIG exploring robotics might naturally lead someone to a book, an educational resource, a specialized tool, or a product related to the subject. A trail exploring architecture might introduce resources that help someone take their interest further. These relationships create an opportunity to experiment with affiliate partnerships that connect commercial offerings to genuine interests and inquiries.
+A DIG exploring robotics might naturally lead someone to a book, an educational resource, a specialized tool, or a related product. A Trail exploring architecture might introduce resources that help someone take their interest further. These relationships create opportunities for affiliate partnerships that connect commercial offerings to genuine interests and inquiries.
 
-This is an experiment I intend to pursue during the initial development of iDIG. The objective isn't to introduce advertising for its own sake or turn every discovery into a purchasing opportunity. It's to explore whether relevant resources can create economic value while remaining subordinate to the integrity of the subject and the observer's freedom to explore it. Affiliate relationships will be clearly identified, and commercial arrangements should never determine the conclusions, sources, or direction of a DIG or trail.
+The objective isn't to introduce advertising for its own sake or turn every discovery into a purchasing opportunity. It's to explore whether relevant resources can create economic value while remaining subordinate to the integrity of the subject and the Observer's freedom to explore it. Affiliate relationships will be clearly identified, and commercial arrangements should never determine the conclusions, sources, or direction of a DIG or Trail.
 
-Sponsorship provides another layer. Individuals, institutions, and organizations can support curators, discovery initiatives, and thematic trails that align with their interests. The resulting resources remain publicly accessible, while sponsorship revenue can be shared among the creators, infrastructure builders, and those responsible for sustaining the ecosystem. The value of a curator’s perspective may extend well beyond the relatively modest computational cost of producing it. That difference creates an opportunity for meaningful economic participation without placing ownership restrictions on the resulting knowledge.
+Sponsorship provides another layer. Individuals, institutions, and organizations can support Curators, discovery initiatives, and thematic Trails that align with their interests. The resulting resources remain publicly accessible, while revenue can be shared among the Curators who cultivate the knowledge, the people who build and maintain the infrastructure, and those responsible for sustaining the ecosystem.
 
-These approaches introduce an important distinction. Commercial sustainability doesn't have to mean commercial influence. Whether through sponsorship or affiliate relationships, the economic opportunity should emerge from the value of discovery rather than the ability to direct it.
+I believe the people who contribute meaningful knowledge and open new pathways for others should have an opportunity to participate in the economic value their work creates. A Curator's perspective may extend well beyond the relatively modest computational cost of producing a DIG. That difference creates an opportunity for meaningful economic participation without placing ownership restrictions on the resulting knowledge.
 
-This doesn't mean iDIG is free from economic interests or potential conflicts. It means the business model is being designed to recognize those conflicts and establish boundaries around them. Commercial sustainability and intellectual independence need not be opposing forces. Sponsors can help finance the creation of knowledge pathways, and relevant commercial resources can help support the infrastructure, without controlling conclusions or the observer's experience.
+These approaches introduce an important distinction. Commercial sustainability doesn't have to mean commercial influence. Sponsors and commercial partners can help finance discovery, but they shouldn't determine what a Curator investigates, which sources are included, what conclusions emerge, or where a Trail leads.
+
+This doesn't mean iDIG is free from economic interests or potential conflicts. It means the business model must recognize those conflicts and establish clear boundaries around them. Commercial arrangements should support the independence of the inquiry, never purchase influence over it.
 
 The economics should reinforce the principles of the system: access should not require personal identity, individuals should retain agency, discovery should not be optimized for engagement, commercial interests should remain separate from intellectual integrity, and intelligence should amplify human inquiry.
 
@@ -257,15 +308,15 @@ I'm one person exploring an idea whose possibilities extend well beyond what I c
 
 The next phase of iDIG isn't simply about adding features, expanding the technology, or attracting more users. It's about finding the people who want to help build something meaningful from the ground up.
 
-I'm looking for independent curators, researchers, subject matter experts, technologists, and simply curious minds who have a subject they care deeply about and would like to explore it more extensively.
+I'm looking for independent Curators, researchers, subject matter experts, technologists, and simply curious minds who have a subject they care deeply about and would like to explore more extensively.
 
 You might be interested in robotics, science, history, architecture, philosophy, music, health, or any number of subjects. You might be an academic, an independent researcher, a practitioner, or someone whose curiosity has taken them well beyond their professional boundaries.
 
 You don't need to be an AI expert. You need an interest worth exploring and a willingness to contribute to something that could become part of a much larger body of shared knowledge.
 
-The first phase is to identify an initial community of curators who want to participate in shaping iDIG. Together, we can explore how trails are constructed, how sources are evaluated, how competing perspectives are represented, and how individual inquiries can connect to a broader web of knowledge.
+The first phase is about identifying an initial community of Curators who want to help shape the future of iDIG. Before opening broader participation, I want to bring these individuals into the conversation, understand their perspectives, and learn from their experience. Their insights will help inform how Trails are constructed, how sources are evaluated, how competing perspectives are represented, and how individual inquiries can connect to a broader web of knowledge.
 
-This isn't a finished system looking for people to populate it. I want the curators to help shape the system itself.
+This isn't a finished system looking for people to populate it. I want the people who eventually contribute to iDIG to have a meaningful voice in shaping the system itself.
 
 In parallel, I'm interested in establishing a strategic partnership capable of helping fund this effort and developing a sustainable economic model that directs resources toward the people building and maintaining the knowledge network.
 
@@ -275,7 +326,7 @@ I see iDIG as an opportunity to bring together three things that are increasingl
 
 The technology is the starting point. The people are the foundation. The knowledge network is what we build together.
 
-If you're a curious mind who would like to help shape this next chapter, I'd welcome [a conversation](https://www.i-dig.io/contact/).
+If you're a curious mind who would like to help shape this next chapter, I'd welcome a conversation.
 
 And if you represent an organization interested in helping establish a new model for funding independent discovery and shared knowledge, I'd welcome that conversation as well.
 
