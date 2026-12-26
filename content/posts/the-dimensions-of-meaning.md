@@ -14,7 +14,7 @@ The next evolution of the web will not be defined by what captures our attention
 
 <div style="border:1px solid #6b7280;border-radius:8px;padding:6px 20px;margin:1.5rem 0">
 
-**iDIG is currently in live beta at i-DIG.io**
+**iDIG is currently in live beta at [i-DIG.io](https://i-dig.io)**
 
 The majority of the features and concepts described in this essay are already active and available to explore. Others represent the next stages of development and the broader vision for a more connected, human-centered approach to discovery.
 
